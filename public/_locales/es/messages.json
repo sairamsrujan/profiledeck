@@ -1,0 +1,578 @@
+{
+  "aboutHeading": {
+    "message": "Acerca de y privacidad"
+  },
+  "actionTitle": {
+    "message": "ProfileDeck: abrir un perfil"
+  },
+  "cancel": {
+    "message": "Cancelar"
+  },
+  "close": {
+    "message": "Cerrar"
+  },
+  "colorBlue": {
+    "message": "Azul"
+  },
+  "colorCyan": {
+    "message": "Cian"
+  },
+  "colorGreen": {
+    "message": "Verde"
+  },
+  "colorGrey": {
+    "message": "Gris"
+  },
+  "colorOrange": {
+    "message": "Naranja"
+  },
+  "colorPink": {
+    "message": "Rosa"
+  },
+  "colorPurple": {
+    "message": "Morado"
+  },
+  "colorRed": {
+    "message": "Rojo"
+  },
+  "colorYellow": {
+    "message": "Amarillo"
+  },
+  "commandNextProfile": {
+    "message": "Cambiar al siguiente perfil abierto"
+  },
+  "commandOpenProfile1": {
+    "message": "Abrir el perfil 1"
+  },
+  "commandOpenProfile2": {
+    "message": "Abrir el perfil 2"
+  },
+  "commandOpenProfile3": {
+    "message": "Abrir el perfil 3"
+  },
+  "commandOpenProfile4": {
+    "message": "Abrir el perfil 4"
+  },
+  "commandOpenProfile5": {
+    "message": "Abrir el perfil 5"
+  },
+  "createAndOpen": {
+    "message": "Crear y abrir"
+  },
+  "createAnother": {
+    "message": "Crear otro"
+  },
+  "createProfile": {
+    "message": "Crear perfil"
+  },
+  "disclaimer": {
+    "message": "Sin relación, respaldo ni patrocinio de WhatsApp o Meta."
+  },
+  "editProfileTitle": {
+    "message": "Editar perfil"
+  },
+  "emojiNone": {
+    "message": "Sin emoji"
+  },
+  "errorGeneric": {
+    "message": "Algo salió mal. Inténtalo de nuevo."
+  },
+  "errorLoading": {
+    "message": "ProfileDeck no pudo cargar tus perfiles. Cierra esta ventana y vuelve a intentarlo; si sigue pasando, recarga la extensión en chrome://extensions."
+  },
+  "errorNameRequired": {
+    "message": "Ponle un nombre al perfil."
+  },
+  "errorTooMany": {
+    "message": "Has alcanzado el número máximo de perfiles."
+  },
+  "extDescription": {
+    "message": "Usa varias cuentas de WhatsApp Web a la vez en un perfil de Chrome, cada una en su pestaña. Sin relación con WhatsApp ni Meta."
+  },
+  "extName": {
+    "message": "ProfileDeck – Pestañas multicuenta"
+  },
+  "extShortName": {
+    "message": "ProfileDeck"
+  },
+  "fieldColor": {
+    "message": "Color"
+  },
+  "fieldEmoji": {
+    "message": "Emoji"
+  },
+  "fieldName": {
+    "message": "Nombre"
+  },
+  "fieldNamePlaceholder": {
+    "message": "p. ej., Trabajo"
+  },
+  "firstProfileHeading": {
+    "message": "Crea tu primer perfil adicional"
+  },
+  "haltFooter": {
+    "message": "Mostrado por la extensión ProfileDeck."
+  },
+  "haltInvalidAddress": {
+    "message": "La dirección indica un perfil no válido ($ID$).",
+    "placeholders": {
+      "id": {
+        "content": "$1",
+        "example": "x"
+      }
+    }
+  },
+  "haltInvalidStored": {
+    "message": "Esta pestaña recuerda un perfil no válido."
+  },
+  "haltProfileErrorTitle": {
+    "message": "Error de perfil"
+  },
+  "haltReopen": {
+    "message": "Vuelve a abrir el perfil desde el botón de la extensión en la barra de herramientas."
+  },
+  "haltStoppedReload": {
+    "message": "Recarga la pestaña para volver a intentarlo. Si sigue pasando, puede que la extensión necesite una actualización."
+  },
+  "haltStoppedText": {
+    "message": "La extensión no pudo separar el almacenamiento de este perfil, así que WhatsApp no se inició. Ninguna de tus sesiones se ha tocado."
+  },
+  "haltStoppedTitle": {
+    "message": "Perfil detenido por seguridad"
+  },
+  "haltWipeBlocked": {
+    "message": "Otra pestaña todavía usa algunos datos. Cierra esa pestaña y vuelve a intentarlo."
+  },
+  "haltWipeChecking": {
+    "message": "Consultando con la extensión…"
+  },
+  "haltWipeDeleting": {
+    "message": "Eliminando los datos de WhatsApp guardados de este perfil…"
+  },
+  "haltWipeDenied": {
+    "message": "Esta eliminación no la inició la extensión, así que no se borró nada."
+  },
+  "haltWipeDeniedHow": {
+    "message": "Para eliminar un perfil, usa el botón de la extensión en la barra de herramientas."
+  },
+  "haltWipeDone": {
+    "message": "Listo. Ya puedes cerrar esta pestaña."
+  },
+  "haltWipeFailed": {
+    "message": "No se pudieron eliminar los datos: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "QuotaExceededError"
+      }
+    }
+  },
+  "haltWipeTitle": {
+    "message": "Eliminando los datos del perfil"
+  },
+  "help": {
+    "message": "Ayuda"
+  },
+  "howHeading": {
+    "message": "Cómo funciona"
+  },
+  "leftoverConfirmDelete": {
+    "message": "Eliminar definitivamente"
+  },
+  "leftoverDelete": {
+    "message": "Eliminar datos"
+  },
+  "leftoverDeleteFailed": {
+    "message": "Algunos datos todavía están en uso. Cierra las demás pestañas de WhatsApp y vuelve a intentarlo."
+  },
+  "leftoverItems": {
+    "message": "Elementos guardados: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "12"
+      }
+    }
+  },
+  "leftoverRestore": {
+    "message": "Restaurar"
+  },
+  "leftoverRestoreFailed": {
+    "message": "No se pudo restaurar este perfil. Puede que ya tengas el número máximo de perfiles."
+  },
+  "leftoverUnnamed": {
+    "message": "Perfil sin nombre ($ID$)",
+    "placeholders": {
+      "id": {
+        "content": "$1",
+        "example": "p1a2b3c4"
+      }
+    }
+  },
+  "leftoversHeading": {
+    "message": "Perfiles encontrados en este navegador"
+  },
+  "leftoversText": {
+    "message": "Los datos de WhatsApp de estos perfiles siguen en Chrome, pero no están en tu lista; por ejemplo, después de reinstalar ProfileDeck o si una eliminación no terminó. Restaura un perfil para volver a usarlo (normalmente vuelve con la sesión iniciada) o elimina sus datos."
+  },
+  "limitLinkedDevices": {
+    "message": "Cada perfil es un dispositivo vinculado de su cuenta de WhatsApp. Un número de teléfono puede tener hasta 4 dispositivos vinculados, que se desconectan si el teléfono pasa unos 14 días sin conexión."
+  },
+  "limitMemory": {
+    "message": "Cada perfil abierto es una pestaña completa de WhatsApp Web y usa unos cientos de MB de memoria."
+  },
+  "limitPush": {
+    "message": "Las notificaciones de un perfil llegan mientras su pestaña está abierta. Solo el perfil Principal puede recibir notificaciones de WhatsApp sin ninguna pestaña abierta."
+  },
+  "limitUpdates": {
+    "message": "Es una herramienta no oficial. Alguna actualización de WhatsApp Web puede requerir una actualización de la extensión."
+  },
+  "limitsHeading": {
+    "message": "Conviene saber"
+  },
+  "mainProfileExplain": {
+    "message": "Principal es la sesión de WhatsApp Web que tienes sin la extensión, en cualquier pestaña abierta directamente en web.whatsapp.com."
+  },
+  "mainTag": {
+    "message": "Principal"
+  },
+  "menuEdit": {
+    "message": "Cambiar nombre o color"
+  },
+  "menuMoveDown": {
+    "message": "Bajar"
+  },
+  "menuMoveUp": {
+    "message": "Subir"
+  },
+  "menuRemove": {
+    "message": "Eliminar perfil…"
+  },
+  "moreActionsFor": {
+    "message": "Más acciones para $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "newProfile": {
+    "message": "Nuevo perfil"
+  },
+  "newProfileTitle": {
+    "message": "Nuevo perfil"
+  },
+  "openAll": {
+    "message": "Abrir todos"
+  },
+  "openAllTitle": {
+    "message": "Abrir todos los perfiles que aún no tienen pestaña"
+  },
+  "openNamed": {
+    "message": "Abrir $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "openProfileNamed": {
+    "message": "Abrir $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "openWithShortcut": {
+    "message": "Abrir (atajo: $KEYS$)",
+    "placeholders": {
+      "keys": {
+        "content": "$1",
+        "example": "Alt+Shift+1"
+      }
+    }
+  },
+  "pageCopied": {
+    "message": "Copiado"
+  },
+  "pageCopyDiagnostics": {
+    "message": "Copiar diagnóstico"
+  },
+  "pageDiagnosticsReport": {
+    "message": "Informe de diagnóstico"
+  },
+  "pageHideLabel": {
+    "message": "Ocultar esta etiqueta"
+  },
+  "pageMainNote": {
+    "message": "Las pestañas abiertas directamente en web.whatsapp.com usan el perfil Principal."
+  },
+  "pageProfileNote": {
+    "message": "Esta pestaña mantiene su propio inicio de sesión de WhatsApp, separado de tus otros perfiles. Los mensajes solo quedan en tu teléfono y en este navegador."
+  },
+  "pageTagTitle": {
+    "message": "Perfil: $NAME$ (haz clic para ver detalles)",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "pageUnknownProfile": {
+    "message": "Perfil desconocido"
+  },
+  "pageUnknownProfileHelp": {
+    "message": "Esta pestaña pertenece a un perfil que ya no existe. Ciérrala y abre un perfil desde el botón de la barra de herramientas."
+  },
+  "pinHint": {
+    "message": "Consejo: fija ProfileDeck en la barra de herramientas (icono de pieza de rompecabezas → fijar) para cambiar de perfil con un clic."
+  },
+  "popupEmptyHint": {
+    "message": "Crea un perfil para usar una segunda cuenta de WhatsApp junto a esta."
+  },
+  "popupLeftoversBanner": {
+    "message": "Todavía hay datos de WhatsApp en este navegador de perfiles que no están en tu lista ($COUNT$).",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "popupLeftoversReview": {
+    "message": "Revisar"
+  },
+  "popupProblemBanner": {
+    "message": "Un perfil se detuvo para proteger tus otras sesiones. Ábrelo y haz clic en su etiqueta para ver detalles."
+  },
+  "privacyHeading": {
+    "message": "Tu privacidad"
+  },
+  "privacyPolicy": {
+    "message": "Política de privacidad"
+  },
+  "privacySummary": {
+    "message": "ProfileDeck no hace ninguna solicitud de red propia y nunca lee tus mensajes. Tus perfiles y los datos de WhatsApp de cada perfil se quedan en este navegador."
+  },
+  "profileBaseName": {
+    "message": "Perfil"
+  },
+  "profileCreated": {
+    "message": "“$NAME$” está listo.",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "profilesHeading": {
+    "message": "Perfiles"
+  },
+  "removeBlocked": {
+    "message": "Algunos datos de este perfil todavía están en uso. Cierra todas sus pestañas y vuelve a intentarlo."
+  },
+  "removeConfirm": {
+    "message": "Eliminar"
+  },
+  "removeExplain": {
+    "message": "Esto cierra las pestañas del perfil y borra de este navegador su inicio de sesión de WhatsApp Web y los mensajes guardados. Tus chats siguen en tu teléfono."
+  },
+  "removeFailed": {
+    "message": "No se pudo eliminar el perfil. Inténtalo de nuevo."
+  },
+  "removePhoneHint": {
+    "message": "Quita también este navegador en el teléfono: WhatsApp → Ajustes → Dispositivos vinculados."
+  },
+  "removeTitle": {
+    "message": "¿Eliminar “$NAME$”?",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "removing": {
+    "message": "Eliminando…"
+  },
+  "reorderHint": {
+    "message": "Consejo: los tres primeros perfiles se abren con Alt+Shift+1, 2 y 3. Cambia el orden con el menú ⋯ o con Alt+↑/↓."
+  },
+  "restoredBaseName": {
+    "message": "Restaurado"
+  },
+  "save": {
+    "message": "Guardar"
+  },
+  "scanHint": {
+    "message": "Ábrelo y, en el teléfono de esa cuenta, ve a WhatsApp → Ajustes → Dispositivos vinculados → Vincular un dispositivo y escanea el código QR."
+  },
+  "settingDiagnostics": {
+    "message": "Detalles técnicos"
+  },
+  "settingDiagnosticsHelp": {
+    "message": "Muestra información técnica adicional en el panel de la etiqueta del perfil. Útil para informar de un problema."
+  },
+  "settingGroupTabs": {
+    "message": "Agrupar pestañas por perfil"
+  },
+  "settingGroupTabsHelp": {
+    "message": "Pon la pestaña de cada perfil en un grupo de pestañas de Chrome con el nombre y el color del perfil."
+  },
+  "settingKeepAwake": {
+    "message": "Mantener los perfiles conectados"
+  },
+  "settingKeepAwakeHelp": {
+    "message": "Evita que el Ahorro de memoria de Chrome descargue las pestañas de perfil, para que sigan conectadas y te sigan notificando."
+  },
+  "settingNotificationPrefix": {
+    "message": "Nombre del perfil en las notificaciones"
+  },
+  "settingNotificationPrefixHelp": {
+    "message": "Empieza los títulos de las notificaciones de WhatsApp con el nombre del perfil."
+  },
+  "settingPageBadge": {
+    "message": "Etiqueta del perfil en WhatsApp"
+  },
+  "settingPageBadgeHelp": {
+    "message": "Muestra una barra de color y el nombre del perfil en la parte superior de la página de WhatsApp."
+  },
+  "settingTabIcon": {
+    "message": "Icono del perfil en las pestañas"
+  },
+  "settingTabIconHelp": {
+    "message": "Usa el color y el emoji del perfil como icono de la pestaña, con un punto rojo cuando hay algo sin leer. Útil para pestañas fijadas, que no muestran título."
+  },
+  "settingTitlePrefix": {
+    "message": "Nombre del perfil en los títulos de pestaña"
+  },
+  "settingTitlePrefixHelp": {
+    "message": "Empieza el título de la pestaña con el nombre del perfil, p. ej., \"💼 Trabajo · (3) WhatsApp\"."
+  },
+  "settings": {
+    "message": "Ajustes"
+  },
+  "settingsHeading": {
+    "message": "Opciones"
+  },
+  "settingsPageTitle": {
+    "message": "Ajustes de ProfileDeck"
+  },
+  "shortcutsChange": {
+    "message": "Cambiar atajos"
+  },
+  "shortcutsHeading": {
+    "message": "Atajos de teclado"
+  },
+  "shortcutsText": {
+    "message": "Alt+Shift+W abre la lista de perfiles. Alt+Shift+1, 2 y 3 abren los tres primeros perfiles. En los ajustes de atajos de Chrome puedes cambiarlos y añadir atajos para los perfiles 4 y 5 y para cambiar al siguiente perfil abierto."
+  },
+  "stateClosed": {
+    "message": "Sin abrir"
+  },
+  "stateDeleting": {
+    "message": "Eliminando…"
+  },
+  "stateOpen": {
+    "message": "Abierto"
+  },
+  "stateOpenUnread": {
+    "message": "Abierto · $COUNT$ sin leer",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "stateProblem": {
+    "message": "Detenido: haz clic para ver por qué"
+  },
+  "statusElsewhere": {
+    "message": "Este perfil está abierto en otra pestaña. WhatsApp funciona en una pestaña por cuenta, así que usa esa pestaña o elige “Usar aquí” en esta."
+  },
+  "statusFatal": {
+    "message": "Detenido: el proceso en segundo plano de WhatsApp no se pudo separar de tus otros perfiles. Recarga la pestaña; si vuelve a pasar, copia el diagnóstico e informa del problema."
+  },
+  "statusHelperFailed": {
+    "message": "No se pudo iniciar un proceso auxiliar de WhatsApp. Puede que la búsqueda o los archivos multimedia no funcionen; recarga la pestaña."
+  },
+  "statusInstallFailed": {
+    "message": "Detenido: no se pudo configurar el almacenamiento separado en esta pestaña."
+  },
+  "statusMain": {
+    "message": "Perfil Principal: el almacenamiento propio de WhatsApp. Los demás perfiles están ocultos para esta pestaña y protegidos de ella."
+  },
+  "statusOk": {
+    "message": "El almacenamiento separado está activo para este perfil."
+  },
+  "statusStarting": {
+    "message": "Iniciando WhatsApp con almacenamiento separado…"
+  },
+  "statusWaiting": {
+    "message": "Esperando a que se inicie WhatsApp…"
+  },
+  "statusWorkerFailed": {
+    "message": "El proceso en segundo plano de WhatsApp no se pudo iniciar en este perfil. Recarga la pestaña; si vuelve a pasar, copia el diagnóstico e informa del problema."
+  },
+  "statusWorkerUnisolated": {
+    "message": "Aviso: WhatsApp inició un proceso en segundo plano sin almacenamiento separado. Cierra esta pestaña e informa del problema."
+  },
+  "step1Text": {
+    "message": "Ponle un nombre y un color para distinguir tus cuentas."
+  },
+  "step1Title": {
+    "message": "Crea un perfil"
+  },
+  "step2Text": {
+    "message": "Se abre WhatsApp Web en una pestaña nueva con su propio inicio de sesión, separado. En el teléfono de esa cuenta, ve a Ajustes → Dispositivos vinculados → Vincular un dispositivo y escanea el código QR."
+  },
+  "step2Title": {
+    "message": "Ábrelo y vincula tu teléfono"
+  },
+  "step3Text": {
+    "message": "Cada perfil mantiene la sesión iniciada en su propia pestaña. Cambia de perfil con el botón de la barra de herramientas o con el teclado:"
+  },
+  "step3Title": {
+    "message": "Cambia cuando quieras"
+  },
+  "unmanagedBanner": {
+    "message": "Hay $COUNT$ pestaña(s) de WhatsApp que estaban abiertas antes de que se iniciara ProfileDeck y aún no están protegidas. Recárgalas antes de usar tus perfiles.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "unmanagedReload": {
+    "message": "Recargarlas ahora"
+  },
+  "versionLabel": {
+    "message": "Versión $VERSION$",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "1.0.0"
+      }
+    }
+  },
+  "welcomePageTitle": {
+    "message": "Te damos la bienvenida a ProfileDeck"
+  },
+  "welcomeSubtitle": {
+    "message": "Usa varias cuentas de WhatsApp Web a la vez, cada una en su propia pestaña."
+  },
+  "welcomeTitle": {
+    "message": "Te damos la bienvenida a ProfileDeck"
+  },
+  "yourProfiles": {
+    "message": "Añadir un perfil"
+  }
+}

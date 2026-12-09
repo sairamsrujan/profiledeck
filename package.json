@@ -1,0 +1,36 @@
+{
+  "name": "profiledeck",
+  "description": "Run several WhatsApp Web accounts side by side in one Chrome profile.",
+  "private": true,
+  "version": "1.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "wxt",
+    "build": "wxt build",
+    "zip": "wxt zip",
+    "typecheck": "wxt prepare && tsc --noEmit",
+    "lint": "oxlint --deny-warnings",
+    "test": "vitest run",
+    "test:e2e": "npm run build && node tests/e2e/run.mjs",
+    "check:whatsapp": "npm run build && node tests/e2e/live-whatsapp.mjs",
+    "check": "npm run typecheck && npm run lint && npm test && npm run test:e2e",
+    "icons": "node scripts/render-icons.mjs",
+    "store-assets": "npm run build && node scripts/store-assets.mjs",
+    "postinstall": "wxt prepare"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@wxt-dev/module-react": "^1.2.2",
+    "oxlint": "^1.96.0",
+    "playwright": "^1.65.2",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2",
+    "wxt": "^0.21.5"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}

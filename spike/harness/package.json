@@ -1,0 +1,13 @@
+{
+  "name": "wamp-spike-harness",
+  "private": true,
+  "type": "module",
+  "description": "Phase 0 test harness: loads the spike extension in Chromium against a mock site and against the public WhatsApp Web login page.",
+  "scripts": {
+    "test:mock": "node run-mock-tests.mjs",
+    "check:whatsapp": "node check-real-whatsapp.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.2"
+  }
+}

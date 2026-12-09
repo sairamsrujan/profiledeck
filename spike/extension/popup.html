@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Profiles (spike)</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <h1>Profiles</h1>
+    <span class="badge">Phase 0 spike</span>
+  </header>
+  <ul id="list"></ul>
+  <form id="add">
+    <input id="name" placeholder="New profile name" maxlength="40" autocomplete="off">
+    <button type="submit">Add</button>
+  </form>
+  <p id="error" role="alert" hidden></p>
+  <p class="note">Each profile opens in its own tab and is linked once with a QR code from that account's phone. "Wipe" deletes a profile's stored session on this computer.</p>
+  <script src="popup.js"></script>
+</body>
+</html>

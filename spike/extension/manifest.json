@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "Multi-Profile Spike (dev build)",
+  "version": "0.0.1",
+  "description": "Phase 0 feasibility test: separate WhatsApp Web sessions per tab. Development build, not for distribution.",
+  "minimum_chrome_version": "111",
+  "permissions": ["storage"],
+  "host_permissions": ["https://web.whatsapp.com/*"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_popup": "popup.html", "default_title": "Profiles (spike)" },
+  "content_scripts": [
+    {
+      "matches": ["https://web.whatsapp.com/*"],
+      "js": ["core.js", "page/isolation.js"],
+      "run_at": "document_start",
+      "world": "MAIN",
+      "all_frames": true,
+      "match_about_blank": true
+    },
+    {
+      "matches": ["https://web.whatsapp.com/*"],
+      "js": ["page/bridge.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["core.js", "worker/prelude-module.js", "worker/prelude-classic.js"],
+      "matches": ["https://web.whatsapp.com/*"]
+    }
+  ]
+}

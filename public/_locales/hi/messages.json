@@ -1,0 +1,578 @@
+{
+  "aboutHeading": {
+    "message": "परिचय और निजता"
+  },
+  "actionTitle": {
+    "message": "ProfileDeck: कोई प्रोफ़ाइल खोलें"
+  },
+  "cancel": {
+    "message": "रद्द करें"
+  },
+  "close": {
+    "message": "बंद करें"
+  },
+  "colorBlue": {
+    "message": "नीला"
+  },
+  "colorCyan": {
+    "message": "सियान"
+  },
+  "colorGreen": {
+    "message": "हरा"
+  },
+  "colorGrey": {
+    "message": "स्लेटी"
+  },
+  "colorOrange": {
+    "message": "नारंगी"
+  },
+  "colorPink": {
+    "message": "गुलाबी"
+  },
+  "colorPurple": {
+    "message": "बैंगनी"
+  },
+  "colorRed": {
+    "message": "लाल"
+  },
+  "colorYellow": {
+    "message": "पीला"
+  },
+  "commandNextProfile": {
+    "message": "अगली खुली प्रोफ़ाइल पर जाएँ"
+  },
+  "commandOpenProfile1": {
+    "message": "प्रोफ़ाइल 1 खोलें"
+  },
+  "commandOpenProfile2": {
+    "message": "प्रोफ़ाइल 2 खोलें"
+  },
+  "commandOpenProfile3": {
+    "message": "प्रोफ़ाइल 3 खोलें"
+  },
+  "commandOpenProfile4": {
+    "message": "प्रोफ़ाइल 4 खोलें"
+  },
+  "commandOpenProfile5": {
+    "message": "प्रोफ़ाइल 5 खोलें"
+  },
+  "createAndOpen": {
+    "message": "बनाएँ और खोलें"
+  },
+  "createAnother": {
+    "message": "एक और बनाएँ"
+  },
+  "createProfile": {
+    "message": "प्रोफ़ाइल बनाएँ"
+  },
+  "disclaimer": {
+    "message": "WhatsApp या Meta से संबद्ध, समर्थित या प्रायोजित नहीं।"
+  },
+  "editProfileTitle": {
+    "message": "प्रोफ़ाइल बदलें"
+  },
+  "emojiNone": {
+    "message": "कोई इमोजी नहीं"
+  },
+  "errorGeneric": {
+    "message": "कुछ गलत हो गया। कृपया फिर से कोशिश करें।"
+  },
+  "errorLoading": {
+    "message": "ProfileDeck आपकी प्रोफ़ाइलें लोड नहीं कर सका। यह विंडो बंद करके फिर से कोशिश करें; अगर ऐसा होता रहे, तो chrome://extensions में एक्सटेंशन को रीलोड करें।"
+  },
+  "errorNameRequired": {
+    "message": "प्रोफ़ाइल को कोई नाम दें।"
+  },
+  "errorTooMany": {
+    "message": "आप प्रोफ़ाइलों की अधिकतम संख्या तक पहुँच गए हैं।"
+  },
+  "extDescription": {
+    "message": "एक ही Chrome प्रोफ़ाइल में कई WhatsApp Web अकाउंट साथ-साथ चलाएँ, हर एक अपने टैब में। WhatsApp या Meta से संबद्ध नहीं।"
+  },
+  "extName": {
+    "message": "ProfileDeck – कई अकाउंट, अलग-अलग टैब"
+  },
+  "extShortName": {
+    "message": "ProfileDeck"
+  },
+  "fieldColor": {
+    "message": "रंग"
+  },
+  "fieldEmoji": {
+    "message": "इमोजी"
+  },
+  "fieldName": {
+    "message": "नाम"
+  },
+  "fieldNamePlaceholder": {
+    "message": "जैसे, काम"
+  },
+  "firstProfileHeading": {
+    "message": "अपनी पहली अतिरिक्त प्रोफ़ाइल बनाएँ"
+  },
+  "haltFooter": {
+    "message": "ProfileDeck एक्सटेंशन द्वारा दिखाया गया।"
+  },
+  "haltInvalidAddress": {
+    "message": "इस पते में दी गई प्रोफ़ाइल अमान्य है ($ID$)।",
+    "placeholders": {
+      "id": {
+        "content": "$1",
+        "example": "x"
+      }
+    }
+  },
+  "haltInvalidStored": {
+    "message": "इस टैब में एक अमान्य प्रोफ़ाइल याद रखी गई है।"
+  },
+  "haltProfileErrorTitle": {
+    "message": "प्रोफ़ाइल में गड़बड़ी"
+  },
+  "haltReopen": {
+    "message": "एक्सटेंशन के टूलबार बटन से प्रोफ़ाइल फिर से खोलें।"
+  },
+  "haltStoppedReload": {
+    "message": "फिर से कोशिश करने के लिए टैब रीलोड करें। अगर ऐसा होता रहे, तो शायद एक्सटेंशन को अपडेट की ज़रूरत है।"
+  },
+  "haltStoppedText": {
+    "message": "एक्सटेंशन इस प्रोफ़ाइल का स्टोरेज अलग नहीं कर सका, इसलिए WhatsApp शुरू नहीं किया गया। आपके किसी भी सेशन को छुआ नहीं गया।"
+  },
+  "haltStoppedTitle": {
+    "message": "सुरक्षा के लिए प्रोफ़ाइल रोकी गई"
+  },
+  "haltWipeBlocked": {
+    "message": "कुछ डेटा अभी किसी दूसरे टैब में इस्तेमाल हो रहा है। वह टैब बंद करके फिर से कोशिश करें।"
+  },
+  "haltWipeChecking": {
+    "message": "एक्सटेंशन से पुष्टि की जा रही है…"
+  },
+  "haltWipeDeleting": {
+    "message": "इस प्रोफ़ाइल का सेव किया गया WhatsApp डेटा मिटाया जा रहा है…"
+  },
+  "haltWipeDenied": {
+    "message": "यह हटाने की प्रक्रिया एक्सटेंशन ने शुरू नहीं की थी, इसलिए कुछ भी नहीं मिटाया गया।"
+  },
+  "haltWipeDeniedHow": {
+    "message": "कोई प्रोफ़ाइल हटाने के लिए एक्सटेंशन का टूलबार बटन इस्तेमाल करें।"
+  },
+  "haltWipeDone": {
+    "message": "हो गया। अब आप यह टैब बंद कर सकते हैं।"
+  },
+  "haltWipeFailed": {
+    "message": "डेटा हटाया नहीं जा सका: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "QuotaExceededError"
+      }
+    }
+  },
+  "haltWipeTitle": {
+    "message": "प्रोफ़ाइल का डेटा हटाया जा रहा है"
+  },
+  "help": {
+    "message": "मदद"
+  },
+  "howHeading": {
+    "message": "यह कैसे काम करता है"
+  },
+  "leftoverConfirmDelete": {
+    "message": "हमेशा के लिए मिटाएँ"
+  },
+  "leftoverDelete": {
+    "message": "डेटा मिटाएँ"
+  },
+  "leftoverDeleteFailed": {
+    "message": "कुछ डेटा अभी इस्तेमाल में है। WhatsApp के दूसरे टैब बंद करके फिर से कोशिश करें।"
+  },
+  "leftoverItems": {
+    "message": "सेव किए गए आइटम: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "12"
+      }
+    }
+  },
+  "leftoverRestore": {
+    "message": "वापस लाएँ"
+  },
+  "leftoverRestoreFailed": {
+    "message": "यह प्रोफ़ाइल वापस नहीं लाई जा सकी। हो सकता है आपके पास पहले से अधिकतम संख्या में प्रोफ़ाइलें हों।"
+  },
+  "leftoverUnnamed": {
+    "message": "बिना नाम की प्रोफ़ाइल ($ID$)",
+    "placeholders": {
+      "id": {
+        "content": "$1",
+        "example": "p1a2b3c4"
+      }
+    }
+  },
+  "leftoversHeading": {
+    "message": "इस ब्राउज़र में मिली प्रोफ़ाइलें"
+  },
+  "leftoversText": {
+    "message": "इन प्रोफ़ाइलों का WhatsApp डेटा अभी भी Chrome में है, लेकिन ये आपकी सूची में नहीं हैं – जैसे ProfileDeck को दोबारा इंस्टॉल करने के बाद, या जब कोई प्रोफ़ाइल पूरी तरह हटाई नहीं जा सकी। किसी प्रोफ़ाइल को फिर से इस्तेमाल करने के लिए उसे वापस लाएँ (आम तौर पर वह लॉग-इन के साथ ही लौटती है), या उसका डेटा मिटा दें।"
+  },
+  "limitLinkedDevices": {
+    "message": "हर प्रोफ़ाइल अपने WhatsApp अकाउंट का एक लिंक किया गया डिवाइस है। एक फ़ोन नंबर से ज़्यादा से ज़्यादा 4 डिवाइस लिंक हो सकते हैं, और फ़ोन लगभग 14 दिन ऑफ़लाइन रहे तो वे डिसकनेक्ट हो जाते हैं।"
+  },
+  "limitMemory": {
+    "message": "हर खुली प्रोफ़ाइल एक पूरा WhatsApp Web टैब है और कुछ सौ MB मेमोरी इस्तेमाल करती है।"
+  },
+  "limitPush": {
+    "message": "किसी प्रोफ़ाइल की सूचनाएँ तभी आती हैं जब उसका टैब खुला हो। कोई टैब खुला न होने पर सिर्फ़ मुख्य प्रोफ़ाइल को WhatsApp की सूचनाएँ मिल सकती हैं।"
+  },
+  "limitUpdates": {
+    "message": "यह एक अनौपचारिक टूल है। कभी-कभी WhatsApp Web के अपडेट के बाद एक्सटेंशन को भी अपडेट करना पड़ सकता है।"
+  },
+  "limitsHeading": {
+    "message": "जानने लायक बातें"
+  },
+  "mainProfileExplain": {
+    "message": "मुख्य वह WhatsApp Web लॉग-इन है जो आपको एक्सटेंशन के बिना मिलता है – web.whatsapp.com पर सीधे खोले गए किसी भी टैब में।"
+  },
+  "mainTag": {
+    "message": "मुख्य"
+  },
+  "menuEdit": {
+    "message": "नाम या रंग बदलें"
+  },
+  "menuMoveDown": {
+    "message": "नीचे ले जाएँ"
+  },
+  "menuMoveUp": {
+    "message": "ऊपर ले जाएँ"
+  },
+  "menuRemove": {
+    "message": "प्रोफ़ाइल हटाएँ…"
+  },
+  "moreActionsFor": {
+    "message": "$NAME$ के लिए और विकल्प",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "newProfile": {
+    "message": "नई प्रोफ़ाइल"
+  },
+  "newProfileTitle": {
+    "message": "नई प्रोफ़ाइल"
+  },
+  "openAll": {
+    "message": "सभी खोलें"
+  },
+  "openAllTitle": {
+    "message": "वे सभी प्रोफ़ाइलें खोलें जिनका अभी कोई टैब नहीं है"
+  },
+  "openNamed": {
+    "message": "$NAME$ खोलें",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "openProfileNamed": {
+    "message": "$NAME$ खोलें",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "openWithShortcut": {
+    "message": "खोलें (शॉर्टकट: $KEYS$)",
+    "placeholders": {
+      "keys": {
+        "content": "$1",
+        "example": "Alt+Shift+1"
+      }
+    }
+  },
+  "pageCopied": {
+    "message": "कॉपी हो गया"
+  },
+  "pageCopyDiagnostics": {
+    "message": "डायग्नोस्टिक्स कॉपी करें"
+  },
+  "pageDiagnosticsReport": {
+    "message": "डायग्नोस्टिक्स रिपोर्ट"
+  },
+  "pageHideLabel": {
+    "message": "यह लेबल छिपाएँ"
+  },
+  "pageMainNote": {
+    "message": "web.whatsapp.com पर सीधे खोले गए टैब मुख्य प्रोफ़ाइल इस्तेमाल करते हैं।"
+  },
+  "pageProfileNote": {
+    "message": "इस टैब का अपना WhatsApp लॉग-इन है, जो आपकी दूसरी प्रोफ़ाइलों से अलग है। मैसेज सिर्फ़ आपके फ़ोन और इस ब्राउज़र में रहते हैं।"
+  },
+  "pageTagTitle": {
+    "message": "प्रोफ़ाइल: $NAME$ (जानकारी के लिए क्लिक करें)",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "pageUnknownProfile": {
+    "message": "अज्ञात प्रोफ़ाइल"
+  },
+  "pageUnknownProfileHelp": {
+    "message": "यह टैब ऐसी प्रोफ़ाइल का है जो अब मौजूद नहीं है। इसे बंद करें और टूलबार बटन से कोई प्रोफ़ाइल खोलें।"
+  },
+  "pinHint": {
+    "message": "सलाह: एक क्लिक में प्रोफ़ाइल बदलने के लिए ProfileDeck को टूलबार पर पिन करें (पज़ल वाला आइकन → पिन)।"
+  },
+  "popupEmptyHint": {
+    "message": "इस अकाउंट के साथ-साथ दूसरा WhatsApp अकाउंट इस्तेमाल करने के लिए एक प्रोफ़ाइल बनाएँ।"
+  },
+  "popupLeftoversBanner": {
+    "message": "इस ब्राउज़र में ऐसी प्रोफ़ाइलों का WhatsApp डेटा अभी भी है जो आपकी सूची में नहीं हैं ($COUNT$)।",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "popupLeftoversReview": {
+    "message": "देखें"
+  },
+  "popupProblemBanner": {
+    "message": "आपके दूसरे सेशन बचाने के लिए एक प्रोफ़ाइल रोकी गई है। जानकारी के लिए उसे खोलें और उसके लेबल पर क्लिक करें।"
+  },
+  "privacyHeading": {
+    "message": "आपकी निजता"
+  },
+  "privacyPolicy": {
+    "message": "निजता नीति"
+  },
+  "privacySummary": {
+    "message": "ProfileDeck अपनी ओर से कोई नेटवर्क अनुरोध नहीं करता और आपके मैसेज कभी नहीं पढ़ता। आपकी प्रोफ़ाइलें और हर प्रोफ़ाइल का WhatsApp डेटा इसी ब्राउज़र में रहता है।"
+  },
+  "profileBaseName": {
+    "message": "प्रोफ़ाइल"
+  },
+  "profileCreated": {
+    "message": "“$NAME$” तैयार है।",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "profilesHeading": {
+    "message": "प्रोफ़ाइलें"
+  },
+  "removeBlocked": {
+    "message": "इस प्रोफ़ाइल का कुछ डेटा अभी इस्तेमाल में है। इसके सभी टैब बंद करके फिर से कोशिश करें।"
+  },
+  "removeConfirm": {
+    "message": "हटाएँ"
+  },
+  "removeExplain": {
+    "message": "इससे प्रोफ़ाइल के टैब बंद हो जाएँगे और इस ब्राउज़र से उसका WhatsApp Web लॉग-इन और कैश किए गए मैसेज मिट जाएँगे। आपकी चैट आपके फ़ोन पर बनी रहेंगी।"
+  },
+  "removeFailed": {
+    "message": "प्रोफ़ाइल हटाई नहीं जा सकी। कृपया फिर से कोशिश करें।"
+  },
+  "removePhoneHint": {
+    "message": "फ़ोन से भी यह ब्राउज़र हटाएँ: WhatsApp → सेटिंग्स → लिंक किए गए डिवाइस।"
+  },
+  "removeTitle": {
+    "message": "“$NAME$” हटाएँ?",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "removing": {
+    "message": "हटाया जा रहा है…"
+  },
+  "reorderHint": {
+    "message": "सलाह: पहली तीन प्रोफ़ाइलें Alt+Shift+1, 2 और 3 से खुलती हैं। ⋯ मेन्यू या Alt+↑/↓ से क्रम बदलें।"
+  },
+  "restoredBaseName": {
+    "message": "वापस लाई गई"
+  },
+  "save": {
+    "message": "सेव करें"
+  },
+  "scanHint": {
+    "message": "इसे खोलें, फिर उस अकाउंट वाले फ़ोन पर WhatsApp → सेटिंग्स → लिंक किए गए डिवाइस → डिवाइस लिंक करें पर जाएँ और QR कोड स्कैन करें।"
+  },
+  "settingDiagnostics": {
+    "message": "तकनीकी जानकारी"
+  },
+  "settingDiagnosticsHelp": {
+    "message": "प्रोफ़ाइल लेबल के पैनल में अतिरिक्त तकनीकी जानकारी दिखाएँ। किसी समस्या की रिपोर्ट करते समय काम आती है।"
+  },
+  "settingGroupTabs": {
+    "message": "टैब को प्रोफ़ाइल के हिसाब से ग्रुप करें"
+  },
+  "settingGroupTabsHelp": {
+    "message": "हर प्रोफ़ाइल के टैब को प्रोफ़ाइल के नाम और रंग वाले Chrome टैब ग्रुप में रखें।"
+  },
+  "settingKeepAwake": {
+    "message": "प्रोफ़ाइलें कनेक्ट रखें"
+  },
+  "settingKeepAwakeHelp": {
+    "message": "Chrome के मेमोरी सेवर को प्रोफ़ाइल टैब अनलोड करने से रोकें, ताकि वे कनेक्ट रहें और आपको सूचनाएँ भेजते रहें।"
+  },
+  "settingNotificationPrefix": {
+    "message": "सूचनाओं में प्रोफ़ाइल का नाम"
+  },
+  "settingNotificationPrefixHelp": {
+    "message": "WhatsApp की सूचनाओं के शीर्षक की शुरुआत में प्रोफ़ाइल का नाम दिखाएँ।"
+  },
+  "settingPageBadge": {
+    "message": "WhatsApp में प्रोफ़ाइल लेबल"
+  },
+  "settingPageBadgeHelp": {
+    "message": "WhatsApp पेज के ऊपर एक रंगीन पट्टी और प्रोफ़ाइल का नाम दिखाएँ।"
+  },
+  "settingTabIcon": {
+    "message": "टैब पर प्रोफ़ाइल आइकन"
+  },
+  "settingTabIconHelp": {
+    "message": "टैब के आइकन के रूप में प्रोफ़ाइल का रंग और इमोजी दिखाएँ, और कुछ बिना पढ़ा हो तो लाल बिंदु। पिन किए गए टैब के लिए उपयोगी, जिनमें शीर्षक नहीं दिखता।"
+  },
+  "settingTitlePrefix": {
+    "message": "टैब के शीर्षक में प्रोफ़ाइल का नाम"
+  },
+  "settingTitlePrefixHelp": {
+    "message": "टैब के शीर्षक की शुरुआत प्रोफ़ाइल के नाम से करें, जैसे \"💼 काम · (3) WhatsApp\"।"
+  },
+  "settings": {
+    "message": "सेटिंग्स"
+  },
+  "settingsHeading": {
+    "message": "विकल्प"
+  },
+  "settingsPageTitle": {
+    "message": "ProfileDeck सेटिंग्स"
+  },
+  "shortcutsChange": {
+    "message": "शॉर्टकट बदलें"
+  },
+  "shortcutsHeading": {
+    "message": "कीबोर्ड शॉर्टकट"
+  },
+  "shortcutsText": {
+    "message": "Alt+Shift+W से प्रोफ़ाइल सूची खुलती है। Alt+Shift+1, 2 और 3 से पहली तीन प्रोफ़ाइलें खुलती हैं। Chrome की शॉर्टकट सेटिंग में आप इन्हें बदल सकते हैं, और प्रोफ़ाइल 4 और 5 तथा अगली खुली प्रोफ़ाइल पर जाने के लिए शॉर्टकट जोड़ सकते हैं।"
+  },
+  "stateClosed": {
+    "message": "खुली नहीं है"
+  },
+  "stateDeleting": {
+    "message": "हटाई जा रही है…"
+  },
+  "stateOpen": {
+    "message": "खुली है"
+  },
+  "stateOpenUnread": {
+    "message": "खुली है · $COUNT$ बिना पढ़े",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "stateProblem": {
+    "message": "रोकी गई – वजह जानने के लिए क्लिक करें"
+  },
+  "statusElsewhere": {
+    "message": "यह प्रोफ़ाइल किसी दूसरे टैब में खुली है। WhatsApp एक अकाउंट के लिए एक ही टैब में चलता है, इसलिए वह टैब इस्तेमाल करें या इस टैब में “यहाँ इस्तेमाल करें” चुनें।"
+  },
+  "statusFatal": {
+    "message": "रोकी गई: WhatsApp की बैकग्राउंड प्रोसेस को आपकी दूसरी प्रोफ़ाइलों से अलग नहीं किया जा सका। टैब रीलोड करें; अगर फिर से ऐसा हो, तो डायग्नोस्टिक्स कॉपी करके इसकी रिपोर्ट करें।"
+  },
+  "statusHelperFailed": {
+    "message": "WhatsApp की एक सहायक प्रोसेस शुरू नहीं हो सकी। खोज या मीडिया शायद काम न करें; टैब रीलोड करें।"
+  },
+  "statusInstallFailed": {
+    "message": "रोकी गई: इस टैब में अलग स्टोरेज सेट नहीं किया जा सका।"
+  },
+  "statusMain": {
+    "message": "मुख्य प्रोफ़ाइल: WhatsApp का अपना स्टोरेज। दूसरी प्रोफ़ाइलें इस टैब से छिपी हुई और सुरक्षित हैं।"
+  },
+  "statusOk": {
+    "message": "इस प्रोफ़ाइल के लिए अलग स्टोरेज चालू है।"
+  },
+  "statusStarting": {
+    "message": "WhatsApp को अलग स्टोरेज के साथ शुरू किया जा रहा है…"
+  },
+  "statusWaiting": {
+    "message": "WhatsApp के शुरू होने का इंतज़ार है…"
+  },
+  "statusWorkerFailed": {
+    "message": "इस प्रोफ़ाइल में WhatsApp की बैकग्राउंड प्रोसेस शुरू नहीं हो सकी। टैब रीलोड करें; अगर फिर से ऐसा हो, तो डायग्नोस्टिक्स कॉपी करके इसकी रिपोर्ट करें।"
+  },
+  "statusWorkerUnisolated": {
+    "message": "चेतावनी: WhatsApp ने अलग स्टोरेज के बिना एक बैकग्राउंड प्रोसेस शुरू की। यह टैब बंद करें और इसकी रिपोर्ट करें।"
+  },
+  "step1Text": {
+    "message": "इसे एक नाम और रंग दें, ताकि आप अपने अकाउंट आसानी से पहचान सकें।"
+  },
+  "step1Title": {
+    "message": "प्रोफ़ाइल बनाएँ"
+  },
+  "step2Text": {
+    "message": "इससे WhatsApp Web एक नए टैब में अपने अलग लॉग-इन के साथ खुलता है। उस अकाउंट वाले फ़ोन पर सेटिंग्स → लिंक किए गए डिवाइस → डिवाइस लिंक करें पर जाएँ और QR कोड स्कैन करें।"
+  },
+  "step2Title": {
+    "message": "इसे खोलें और अपना फ़ोन लिंक करें"
+  },
+  "step3Text": {
+    "message": "हर प्रोफ़ाइल अपने टैब में लॉग-इन रहती है। टूलबार बटन या कीबोर्ड से बदलें:"
+  },
+  "step3Title": {
+    "message": "जब चाहें बदलें"
+  },
+  "unmanagedBanner": {
+    "message": "WhatsApp के $COUNT$ टैब ProfileDeck के शुरू होने से पहले से खुले थे और अभी सुरक्षित नहीं हैं। अपनी प्रोफ़ाइलें इस्तेमाल करने से पहले उन्हें रीलोड करें।",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "unmanagedReload": {
+    "message": "अभी रीलोड करें"
+  },
+  "versionLabel": {
+    "message": "वर्शन $VERSION$",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "1.0.0"
+      }
+    }
+  },
+  "welcomePageTitle": {
+    "message": "ProfileDeck में आपका स्वागत है"
+  },
+  "welcomeSubtitle": {
+    "message": "कई WhatsApp Web अकाउंट साथ-साथ इस्तेमाल करें, हर एक अपने टैब में।"
+  },
+  "welcomeTitle": {
+    "message": "ProfileDeck में आपका स्वागत है"
+  },
+  "yourProfiles": {
+    "message": "प्रोफ़ाइल जोड़ें"
+  }
+}

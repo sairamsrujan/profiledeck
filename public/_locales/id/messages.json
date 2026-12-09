@@ -1,0 +1,578 @@
+{
+  "aboutHeading": {
+    "message": "Tentang dan privasi"
+  },
+  "actionTitle": {
+    "message": "ProfileDeck: buka profil"
+  },
+  "cancel": {
+    "message": "Batal"
+  },
+  "close": {
+    "message": "Tutup"
+  },
+  "colorBlue": {
+    "message": "Biru"
+  },
+  "colorCyan": {
+    "message": "Sian"
+  },
+  "colorGreen": {
+    "message": "Hijau"
+  },
+  "colorGrey": {
+    "message": "Abu-abu"
+  },
+  "colorOrange": {
+    "message": "Oranye"
+  },
+  "colorPink": {
+    "message": "Merah muda"
+  },
+  "colorPurple": {
+    "message": "Ungu"
+  },
+  "colorRed": {
+    "message": "Merah"
+  },
+  "colorYellow": {
+    "message": "Kuning"
+  },
+  "commandNextProfile": {
+    "message": "Beralih ke profil terbuka berikutnya"
+  },
+  "commandOpenProfile1": {
+    "message": "Buka profil 1"
+  },
+  "commandOpenProfile2": {
+    "message": "Buka profil 2"
+  },
+  "commandOpenProfile3": {
+    "message": "Buka profil 3"
+  },
+  "commandOpenProfile4": {
+    "message": "Buka profil 4"
+  },
+  "commandOpenProfile5": {
+    "message": "Buka profil 5"
+  },
+  "createAndOpen": {
+    "message": "Buat dan buka"
+  },
+  "createAnother": {
+    "message": "Buat lagi"
+  },
+  "createProfile": {
+    "message": "Buat profil"
+  },
+  "disclaimer": {
+    "message": "Tidak berafiliasi dengan, didukung, atau disponsori oleh WhatsApp atau Meta."
+  },
+  "editProfileTitle": {
+    "message": "Edit profil"
+  },
+  "emojiNone": {
+    "message": "Tanpa emoji"
+  },
+  "errorGeneric": {
+    "message": "Terjadi kesalahan. Coba lagi."
+  },
+  "errorLoading": {
+    "message": "ProfileDeck tidak dapat memuat profil Anda. Tutup jendela ini lalu coba lagi; jika terus terjadi, muat ulang ekstensi di chrome://extensions."
+  },
+  "errorNameRequired": {
+    "message": "Beri nama profil ini."
+  },
+  "errorTooMany": {
+    "message": "Anda sudah mencapai jumlah profil maksimum."
+  },
+  "extDescription": {
+    "message": "Pakai beberapa akun WhatsApp Web berdampingan di satu profil Chrome, tiap akun di tabnya sendiri. Bukan afiliasi WhatsApp/Meta."
+  },
+  "extName": {
+    "message": "ProfileDeck – Tab Multi-Akun"
+  },
+  "extShortName": {
+    "message": "ProfileDeck"
+  },
+  "fieldColor": {
+    "message": "Warna"
+  },
+  "fieldEmoji": {
+    "message": "Emoji"
+  },
+  "fieldName": {
+    "message": "Nama"
+  },
+  "fieldNamePlaceholder": {
+    "message": "mis. Kerja"
+  },
+  "firstProfileHeading": {
+    "message": "Buat profil tambahan pertama Anda"
+  },
+  "haltFooter": {
+    "message": "Ditampilkan oleh ekstensi ProfileDeck."
+  },
+  "haltInvalidAddress": {
+    "message": "Alamat ini menyebut profil yang tidak valid ($ID$).",
+    "placeholders": {
+      "id": {
+        "content": "$1",
+        "example": "x"
+      }
+    }
+  },
+  "haltInvalidStored": {
+    "message": "Tab ini mengingat profil yang tidak valid."
+  },
+  "haltProfileErrorTitle": {
+    "message": "Kesalahan profil"
+  },
+  "haltReopen": {
+    "message": "Buka lagi profil dari tombol ekstensi di toolbar."
+  },
+  "haltStoppedReload": {
+    "message": "Muat ulang tab untuk mencoba lagi. Jika terus terjadi, ekstensi mungkin perlu diperbarui."
+  },
+  "haltStoppedText": {
+    "message": "Ekstensi tidak dapat memisahkan penyimpanan profil ini, jadi WhatsApp tidak dijalankan. Tidak ada sesi Anda yang tersentuh."
+  },
+  "haltStoppedTitle": {
+    "message": "Profil dihentikan demi keamanan"
+  },
+  "haltWipeBlocked": {
+    "message": "Sebagian data masih digunakan oleh tab lain. Tutup tab itu lalu coba lagi."
+  },
+  "haltWipeChecking": {
+    "message": "Memeriksa dengan ekstensi…"
+  },
+  "haltWipeDeleting": {
+    "message": "Menghapus data WhatsApp tersimpan milik profil ini…"
+  },
+  "haltWipeDenied": {
+    "message": "Penghapusan ini tidak dimulai dari ekstensi, jadi tidak ada yang dihapus."
+  },
+  "haltWipeDeniedHow": {
+    "message": "Untuk menghapus profil, gunakan tombol ekstensi di toolbar."
+  },
+  "haltWipeDone": {
+    "message": "Selesai. Anda dapat menutup tab ini."
+  },
+  "haltWipeFailed": {
+    "message": "Data tidak dapat dihapus: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "QuotaExceededError"
+      }
+    }
+  },
+  "haltWipeTitle": {
+    "message": "Menghapus data profil"
+  },
+  "help": {
+    "message": "Bantuan"
+  },
+  "howHeading": {
+    "message": "Cara kerjanya"
+  },
+  "leftoverConfirmDelete": {
+    "message": "Hapus permanen"
+  },
+  "leftoverDelete": {
+    "message": "Hapus data"
+  },
+  "leftoverDeleteFailed": {
+    "message": "Sebagian data masih digunakan. Tutup tab WhatsApp lainnya lalu coba lagi."
+  },
+  "leftoverItems": {
+    "message": "Item tersimpan: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "12"
+      }
+    }
+  },
+  "leftoverRestore": {
+    "message": "Pulihkan"
+  },
+  "leftoverRestoreFailed": {
+    "message": "Profil ini tidak dapat dipulihkan. Mungkin Anda sudah memiliki jumlah profil maksimum."
+  },
+  "leftoverUnnamed": {
+    "message": "Profil tanpa nama ($ID$)",
+    "placeholders": {
+      "id": {
+        "content": "$1",
+        "example": "p1a2b3c4"
+      }
+    }
+  },
+  "leftoversHeading": {
+    "message": "Profil yang ditemukan di browser ini"
+  },
+  "leftoversText": {
+    "message": "Data WhatsApp untuk profil-profil ini masih ada di Chrome, tetapi tidak ada di daftar Anda – misalnya setelah menginstal ulang ProfileDeck, atau saat penghapusan tidak selesai. Pulihkan profil untuk memakainya lagi (biasanya kembali dalam keadaan masih login), atau hapus datanya."
+  },
+  "limitLinkedDevices": {
+    "message": "Setiap profil adalah perangkat tertaut dari akun WhatsApp-nya. Satu nomor telepon dapat memiliki hingga 4 perangkat tertaut, dan perangkat itu terputus jika ponsel offline sekitar 14 hari."
+  },
+  "limitMemory": {
+    "message": "Setiap profil yang terbuka adalah tab WhatsApp Web lengkap dan memakai beberapa ratus MB memori."
+  },
+  "limitPush": {
+    "message": "Notifikasi untuk profil masuk selama tabnya terbuka. Hanya profil Utama yang dapat menerima notifikasi WhatsApp saat tidak ada tab yang terbuka."
+  },
+  "limitUpdates": {
+    "message": "Ini alat tidak resmi. Pembaruan WhatsApp Web kadang-kadang memerlukan pembaruan ekstensi."
+  },
+  "limitsHeading": {
+    "message": "Perlu diketahui"
+  },
+  "mainProfileExplain": {
+    "message": "Utama adalah login WhatsApp Web yang Anda miliki tanpa ekstensi, di tab mana pun yang dibuka langsung di web.whatsapp.com."
+  },
+  "mainTag": {
+    "message": "Utama"
+  },
+  "menuEdit": {
+    "message": "Ganti nama atau warna"
+  },
+  "menuMoveDown": {
+    "message": "Pindah ke bawah"
+  },
+  "menuMoveUp": {
+    "message": "Pindah ke atas"
+  },
+  "menuRemove": {
+    "message": "Hapus profil…"
+  },
+  "moreActionsFor": {
+    "message": "Tindakan lain untuk $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "newProfile": {
+    "message": "Profil baru"
+  },
+  "newProfileTitle": {
+    "message": "Profil baru"
+  },
+  "openAll": {
+    "message": "Buka semua"
+  },
+  "openAllTitle": {
+    "message": "Buka semua profil yang belum punya tab"
+  },
+  "openNamed": {
+    "message": "Buka $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "openProfileNamed": {
+    "message": "Buka $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "openWithShortcut": {
+    "message": "Buka (pintasan: $KEYS$)",
+    "placeholders": {
+      "keys": {
+        "content": "$1",
+        "example": "Alt+Shift+1"
+      }
+    }
+  },
+  "pageCopied": {
+    "message": "Tersalin"
+  },
+  "pageCopyDiagnostics": {
+    "message": "Salin diagnostik"
+  },
+  "pageDiagnosticsReport": {
+    "message": "Laporan diagnostik"
+  },
+  "pageHideLabel": {
+    "message": "Sembunyikan label ini"
+  },
+  "pageMainNote": {
+    "message": "Tab yang dibuka langsung di web.whatsapp.com memakai profil Utama."
+  },
+  "pageProfileNote": {
+    "message": "Tab ini memiliki login WhatsApp sendiri, terpisah dari profil Anda yang lain. Pesan hanya tersimpan di ponsel Anda dan di browser ini."
+  },
+  "pageTagTitle": {
+    "message": "Profil: $NAME$ (klik untuk detail)",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "pageUnknownProfile": {
+    "message": "Profil tidak dikenal"
+  },
+  "pageUnknownProfileHelp": {
+    "message": "Tab ini milik profil yang sudah tidak ada. Tutup tab ini dan buka profil dari tombol toolbar."
+  },
+  "pinHint": {
+    "message": "Tips: sematkan ProfileDeck ke toolbar (ikon kepingan puzzle → sematkan) agar dapat berganti profil dengan sekali klik."
+  },
+  "popupEmptyHint": {
+    "message": "Buat profil untuk memakai akun WhatsApp kedua bersama akun ini."
+  },
+  "popupLeftoversBanner": {
+    "message": "Masih ada data WhatsApp di browser ini dari profil yang tidak ada di daftar Anda ($COUNT$).",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "popupLeftoversReview": {
+    "message": "Tinjau"
+  },
+  "popupProblemBanner": {
+    "message": "Sebuah profil dihentikan untuk melindungi sesi Anda yang lain. Buka profil itu dan klik labelnya untuk detail."
+  },
+  "privacyHeading": {
+    "message": "Privasi Anda"
+  },
+  "privacyPolicy": {
+    "message": "Kebijakan privasi"
+  },
+  "privacySummary": {
+    "message": "ProfileDeck tidak membuat permintaan jaringan sendiri dan tidak pernah membaca pesan Anda. Profil Anda dan data WhatsApp setiap profil tetap di browser ini."
+  },
+  "profileBaseName": {
+    "message": "Profil"
+  },
+  "profileCreated": {
+    "message": "“$NAME$” sudah siap.",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "profilesHeading": {
+    "message": "Profil"
+  },
+  "removeBlocked": {
+    "message": "Sebagian data profil ini masih digunakan. Tutup semua tabnya lalu coba lagi."
+  },
+  "removeConfirm": {
+    "message": "Hapus"
+  },
+  "removeExplain": {
+    "message": "Ini menutup tab profil dan menghapus login WhatsApp Web serta pesan yang di-cache dari browser ini. Chat Anda tetap ada di ponsel."
+  },
+  "removeFailed": {
+    "message": "Profil tidak dapat dihapus. Coba lagi."
+  },
+  "removePhoneHint": {
+    "message": "Hapus juga browser ini dari ponsel: WhatsApp → Setelan → Perangkat tertaut."
+  },
+  "removeTitle": {
+    "message": "Hapus “$NAME$”?",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "removing": {
+    "message": "Menghapus…"
+  },
+  "reorderHint": {
+    "message": "Tips: tiga profil pertama terbuka dengan Alt+Shift+1, 2, dan 3. Ubah urutan dengan menu ⋯ atau Alt+↑/↓."
+  },
+  "restoredBaseName": {
+    "message": "Dipulihkan"
+  },
+  "save": {
+    "message": "Simpan"
+  },
+  "scanHint": {
+    "message": "Buka profil ini, lalu di ponsel untuk akun tersebut buka WhatsApp → Setelan → Perangkat tertaut → Tautkan perangkat, dan pindai kode QR."
+  },
+  "settingDiagnostics": {
+    "message": "Detail teknis"
+  },
+  "settingDiagnosticsHelp": {
+    "message": "Tampilkan informasi teknis tambahan di panel label profil. Berguna saat melaporkan masalah."
+  },
+  "settingGroupTabs": {
+    "message": "Kelompokkan tab per profil"
+  },
+  "settingGroupTabsHelp": {
+    "message": "Masukkan tab setiap profil ke grup tab Chrome dengan nama dan warna profil."
+  },
+  "settingKeepAwake": {
+    "message": "Biarkan profil tetap terhubung"
+  },
+  "settingKeepAwakeHelp": {
+    "message": "Cegah Penghemat Memori Chrome menonaktifkan tab profil, agar tetap terhubung dan terus mengirim notifikasi."
+  },
+  "settingNotificationPrefix": {
+    "message": "Nama profil di notifikasi"
+  },
+  "settingNotificationPrefixHelp": {
+    "message": "Awali judul notifikasi WhatsApp dengan nama profil."
+  },
+  "settingPageBadge": {
+    "message": "Label profil di WhatsApp"
+  },
+  "settingPageBadgeHelp": {
+    "message": "Tampilkan bilah berwarna dan nama profil di bagian atas halaman WhatsApp."
+  },
+  "settingTabIcon": {
+    "message": "Ikon profil di tab"
+  },
+  "settingTabIconHelp": {
+    "message": "Tampilkan warna dan emoji profil sebagai ikon tab, dengan titik merah jika ada yang belum dibaca. Praktis untuk tab yang disematkan, yang tidak menampilkan judul."
+  },
+  "settingTitlePrefix": {
+    "message": "Nama profil di judul tab"
+  },
+  "settingTitlePrefixHelp": {
+    "message": "Awali judul tab dengan nama profil, mis. \"💼 Kerja · (3) WhatsApp\"."
+  },
+  "settings": {
+    "message": "Setelan"
+  },
+  "settingsHeading": {
+    "message": "Opsi"
+  },
+  "settingsPageTitle": {
+    "message": "Setelan ProfileDeck"
+  },
+  "shortcutsChange": {
+    "message": "Ubah pintasan"
+  },
+  "shortcutsHeading": {
+    "message": "Pintasan keyboard"
+  },
+  "shortcutsText": {
+    "message": "Alt+Shift+W membuka daftar profil. Alt+Shift+1, 2, dan 3 membuka tiga profil pertama. Di setelan pintasan Chrome, Anda dapat mengubahnya dan menambahkan pintasan untuk profil 4 dan 5 serta untuk beralih ke profil terbuka berikutnya."
+  },
+  "stateClosed": {
+    "message": "Belum dibuka"
+  },
+  "stateDeleting": {
+    "message": "Menghapus…"
+  },
+  "stateOpen": {
+    "message": "Terbuka"
+  },
+  "stateOpenUnread": {
+    "message": "Terbuka · $COUNT$ belum dibaca",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "stateProblem": {
+    "message": "Dihentikan – klik untuk melihat alasannya"
+  },
+  "statusElsewhere": {
+    "message": "Profil ini terbuka di tab lain. WhatsApp hanya berjalan di satu tab per akun, jadi gunakan tab itu atau pilih “Gunakan di sini” di tab ini."
+  },
+  "statusFatal": {
+    "message": "Dihentikan: proses latar belakang WhatsApp tidak dapat dipisahkan dari profil Anda yang lain. Muat ulang tab; jika terjadi lagi, salin diagnostik dan laporkan."
+  },
+  "statusHelperFailed": {
+    "message": "Proses pembantu WhatsApp gagal dimulai. Pencarian atau media mungkin tidak berfungsi; muat ulang tab."
+  },
+  "statusInstallFailed": {
+    "message": "Dihentikan: penyimpanan terpisah tidak dapat disiapkan di tab ini."
+  },
+  "statusMain": {
+    "message": "Profil Utama: penyimpanan WhatsApp sendiri. Profil lain disembunyikan dari tab ini dan dilindungi darinya."
+  },
+  "statusOk": {
+    "message": "Penyimpanan terpisah aktif untuk profil ini."
+  },
+  "statusStarting": {
+    "message": "Memulai WhatsApp dengan penyimpanan terpisah…"
+  },
+  "statusWaiting": {
+    "message": "Menunggu WhatsApp dimulai…"
+  },
+  "statusWorkerFailed": {
+    "message": "Proses latar belakang WhatsApp gagal dimulai di profil ini. Muat ulang tab; jika terjadi lagi, salin diagnostik dan laporkan."
+  },
+  "statusWorkerUnisolated": {
+    "message": "Peringatan: WhatsApp memulai proses latar belakang tanpa penyimpanan terpisah. Tutup tab ini dan laporkan."
+  },
+  "step1Text": {
+    "message": "Beri nama dan warna agar Anda dapat membedakan akun-akun Anda."
+  },
+  "step1Title": {
+    "message": "Buat profil"
+  },
+  "step2Text": {
+    "message": "WhatsApp Web terbuka di tab baru dengan login sendiri yang terpisah. Di ponsel untuk akun tersebut, buka Setelan → Perangkat tertaut → Tautkan perangkat, lalu pindai kode QR."
+  },
+  "step2Title": {
+    "message": "Buka dan tautkan ponsel Anda"
+  },
+  "step3Text": {
+    "message": "Setiap profil tetap login di tabnya sendiri. Beralih dengan tombol toolbar atau keyboard:"
+  },
+  "step3Title": {
+    "message": "Beralih kapan saja"
+  },
+  "unmanagedBanner": {
+    "message": "$COUNT$ tab WhatsApp sudah terbuka sebelum ProfileDeck dimulai dan belum terlindungi. Muat ulang tab tersebut sebelum memakai profil Anda.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "unmanagedReload": {
+    "message": "Muat ulang sekarang"
+  },
+  "versionLabel": {
+    "message": "Versi $VERSION$",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "1.0.0"
+      }
+    }
+  },
+  "welcomePageTitle": {
+    "message": "Selamat datang di ProfileDeck"
+  },
+  "welcomeSubtitle": {
+    "message": "Pakai beberapa akun WhatsApp Web berdampingan, masing-masing di tabnya sendiri."
+  },
+  "welcomeTitle": {
+    "message": "Selamat datang di ProfileDeck"
+  },
+  "yourProfiles": {
+    "message": "Tambahkan profil"
+  }
+}

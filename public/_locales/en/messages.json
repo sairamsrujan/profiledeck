@@ -1,0 +1,581 @@
+{
+  "aboutHeading": {
+    "message": "About and privacy"
+  },
+  "actionTitle": {
+    "message": "ProfileDeck: open a profile"
+  },
+  "cancel": {
+    "message": "Cancel"
+  },
+  "close": {
+    "message": "Close"
+  },
+  "colorBlue": {
+    "message": "Blue"
+  },
+  "colorCyan": {
+    "message": "Cyan"
+  },
+  "colorGreen": {
+    "message": "Green"
+  },
+  "colorGrey": {
+    "message": "Grey"
+  },
+  "colorOrange": {
+    "message": "Orange"
+  },
+  "colorPink": {
+    "message": "Pink"
+  },
+  "colorPurple": {
+    "message": "Purple"
+  },
+  "colorRed": {
+    "message": "Red"
+  },
+  "colorYellow": {
+    "message": "Yellow"
+  },
+  "commandNextProfile": {
+    "message": "Switch to the next open profile"
+  },
+  "commandOpenProfile1": {
+    "message": "Open profile 1"
+  },
+  "commandOpenProfile2": {
+    "message": "Open profile 2"
+  },
+  "commandOpenProfile3": {
+    "message": "Open profile 3"
+  },
+  "commandOpenProfile4": {
+    "message": "Open profile 4"
+  },
+  "commandOpenProfile5": {
+    "message": "Open profile 5"
+  },
+  "createAndOpen": {
+    "message": "Create and open"
+  },
+  "createAnother": {
+    "message": "Create another"
+  },
+  "createProfile": {
+    "message": "Create profile"
+  },
+  "disclaimer": {
+    "message": "Not affiliated with, endorsed or sponsored by WhatsApp or Meta."
+  },
+  "editProfileTitle": {
+    "message": "Edit profile"
+  },
+  "emojiNone": {
+    "message": "No emoji"
+  },
+  "errorGeneric": {
+    "message": "Something went wrong. Please try again."
+  },
+  "errorLoading": {
+    "message": "ProfileDeck could not load your profiles. Close this window and try again; if it keeps happening, reload the extension in chrome://extensions."
+  },
+  "errorNameRequired": {
+    "message": "Give the profile a name."
+  },
+  "errorTooMany": {
+    "message": "You have reached the maximum number of profiles."
+  },
+  "extDescription": {
+    "message": "Use several WhatsApp Web accounts side by side in one Chrome profile, each in its own tab. Not affiliated with WhatsApp or Meta.",
+    "description": "Store description, max 132 chars"
+  },
+  "extName": {
+    "message": "ProfileDeck – Multi-Account Tabs",
+    "description": "Store name (max 75 chars). Must not contain 'WhatsApp' (Meta brand rules)."
+  },
+  "extShortName": {
+    "message": "ProfileDeck",
+    "description": "Short name"
+  },
+  "fieldColor": {
+    "message": "Colour"
+  },
+  "fieldEmoji": {
+    "message": "Emoji"
+  },
+  "fieldName": {
+    "message": "Name"
+  },
+  "fieldNamePlaceholder": {
+    "message": "e.g. Work"
+  },
+  "firstProfileHeading": {
+    "message": "Create your first extra profile"
+  },
+  "haltFooter": {
+    "message": "Shown by the ProfileDeck extension."
+  },
+  "haltInvalidAddress": {
+    "message": "The address names an invalid profile ($ID$).",
+    "placeholders": {
+      "id": {
+        "content": "$1",
+        "example": "x"
+      }
+    }
+  },
+  "haltInvalidStored": {
+    "message": "This tab remembers an invalid profile."
+  },
+  "haltProfileErrorTitle": {
+    "message": "Profile error"
+  },
+  "haltReopen": {
+    "message": "Open the profile again from the extension’s toolbar button."
+  },
+  "haltStoppedReload": {
+    "message": "Reload the tab to try again. If it keeps happening, the extension may need an update."
+  },
+  "haltStoppedText": {
+    "message": "The extension could not separate this profile’s storage, so WhatsApp was not started. None of your sessions were touched."
+  },
+  "haltStoppedTitle": {
+    "message": "Profile stopped for safety"
+  },
+  "haltWipeBlocked": {
+    "message": "Some data is still in use by another tab. Close that tab and try again."
+  },
+  "haltWipeChecking": {
+    "message": "Checking with the extension…"
+  },
+  "haltWipeDeleting": {
+    "message": "Deleting this profile’s stored WhatsApp data…"
+  },
+  "haltWipeDenied": {
+    "message": "This removal was not started from the extension, so nothing was deleted."
+  },
+  "haltWipeDeniedHow": {
+    "message": "To remove a profile, use the extension’s toolbar button."
+  },
+  "haltWipeDone": {
+    "message": "Done. You can close this tab."
+  },
+  "haltWipeFailed": {
+    "message": "Could not remove the data: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "QuotaExceededError"
+      }
+    }
+  },
+  "haltWipeTitle": {
+    "message": "Removing profile data"
+  },
+  "help": {
+    "message": "Help"
+  },
+  "howHeading": {
+    "message": "How it works"
+  },
+  "leftoverConfirmDelete": {
+    "message": "Delete for good"
+  },
+  "leftoverDelete": {
+    "message": "Delete data"
+  },
+  "leftoverDeleteFailed": {
+    "message": "Some of the data is still in use. Close other WhatsApp tabs and try again."
+  },
+  "leftoverItems": {
+    "message": "Stored items: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "12"
+      }
+    }
+  },
+  "leftoverRestore": {
+    "message": "Restore"
+  },
+  "leftoverRestoreFailed": {
+    "message": "This profile couldn't be restored. You may already have the maximum number of profiles."
+  },
+  "leftoverUnnamed": {
+    "message": "Unnamed profile ($ID$)",
+    "placeholders": {
+      "id": {
+        "content": "$1",
+        "example": "p1a2b3c4"
+      }
+    }
+  },
+  "leftoversHeading": {
+    "message": "Profiles found in this browser"
+  },
+  "leftoversText": {
+    "message": "WhatsApp data for these profiles is still in Chrome, but they aren't in your list – for example after reinstalling ProfileDeck, or when a removal didn't finish. Restore a profile to use it again (it usually comes back still logged in), or delete its data."
+  },
+  "limitLinkedDevices": {
+    "message": "Each profile is a linked device of its WhatsApp account. A phone number can have up to 4 linked devices, and they disconnect if the phone stays offline for about 14 days."
+  },
+  "limitMemory": {
+    "message": "Every open profile is a full WhatsApp Web tab and uses a few hundred MB of memory."
+  },
+  "limitPush": {
+    "message": "Notifications for a profile arrive while its tab is open. Only the Main profile can receive WhatsApp's notifications when no tab is open."
+  },
+  "limitUpdates": {
+    "message": "This is an unofficial tool. A WhatsApp Web update can occasionally require an extension update."
+  },
+  "limitsHeading": {
+    "message": "Good to know"
+  },
+  "mainProfileExplain": {
+    "message": "Main is the WhatsApp Web login you get without the extension, in any tab opened directly at web.whatsapp.com."
+  },
+  "mainTag": {
+    "message": "Main"
+  },
+  "menuEdit": {
+    "message": "Rename or recolour"
+  },
+  "menuMoveDown": {
+    "message": "Move down"
+  },
+  "menuMoveUp": {
+    "message": "Move up"
+  },
+  "menuRemove": {
+    "message": "Remove profile…"
+  },
+  "moreActionsFor": {
+    "message": "More actions for $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "newProfile": {
+    "message": "New profile"
+  },
+  "newProfileTitle": {
+    "message": "New profile"
+  },
+  "openAll": {
+    "message": "Open all"
+  },
+  "openAllTitle": {
+    "message": "Open every profile that has no tab yet"
+  },
+  "openNamed": {
+    "message": "Open $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "openProfileNamed": {
+    "message": "Open $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "openWithShortcut": {
+    "message": "Open (shortcut: $KEYS$)",
+    "placeholders": {
+      "keys": {
+        "content": "$1",
+        "example": "Alt+Shift+1"
+      }
+    }
+  },
+  "pageCopied": {
+    "message": "Copied"
+  },
+  "pageCopyDiagnostics": {
+    "message": "Copy diagnostics"
+  },
+  "pageDiagnosticsReport": {
+    "message": "Diagnostics report"
+  },
+  "pageHideLabel": {
+    "message": "Hide this label"
+  },
+  "pageMainNote": {
+    "message": "Tabs opened directly at web.whatsapp.com use the Main profile."
+  },
+  "pageProfileNote": {
+    "message": "This tab keeps its own WhatsApp login, separate from your other profiles. Messages stay on your phone and in this browser only."
+  },
+  "pageTagTitle": {
+    "message": "Profile: $NAME$ (click for details)",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "pageUnknownProfile": {
+    "message": "Unknown profile"
+  },
+  "pageUnknownProfileHelp": {
+    "message": "This tab belongs to a profile that no longer exists. Close it and open a profile from the toolbar button."
+  },
+  "pinHint": {
+    "message": "Tip: pin ProfileDeck to the toolbar (puzzle-piece icon → pin) to switch profiles with one click."
+  },
+  "popupEmptyHint": {
+    "message": "Create a profile to use a second WhatsApp account alongside this one."
+  },
+  "popupLeftoversBanner": {
+    "message": "WhatsApp data from profiles that aren't in your list is still in this browser ($COUNT$).",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "popupLeftoversReview": {
+    "message": "Review"
+  },
+  "popupProblemBanner": {
+    "message": "A profile stopped to protect your other sessions. Open it and click its label for details."
+  },
+  "privacyHeading": {
+    "message": "Your privacy"
+  },
+  "privacyPolicy": {
+    "message": "Privacy policy"
+  },
+  "privacySummary": {
+    "message": "ProfileDeck makes no network requests of its own and never reads your messages. Your profiles and each profile's WhatsApp data stay in this browser."
+  },
+  "profileBaseName": {
+    "message": "Profile"
+  },
+  "profileCreated": {
+    "message": "“$NAME$” is ready.",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "profilesHeading": {
+    "message": "Profiles"
+  },
+  "removeBlocked": {
+    "message": "Some of this profile's data is still in use. Close all of its tabs and try again."
+  },
+  "removeConfirm": {
+    "message": "Remove"
+  },
+  "removeExplain": {
+    "message": "This closes the profile's tabs and deletes its WhatsApp Web login and cached messages from this browser. Your chats stay on your phone."
+  },
+  "removeFailed": {
+    "message": "The profile could not be removed. Please try again."
+  },
+  "removePhoneHint": {
+    "message": "Also remove this browser from the phone: WhatsApp → Settings → Linked devices."
+  },
+  "removeTitle": {
+    "message": "Remove “$NAME$”?",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Work"
+      }
+    }
+  },
+  "removing": {
+    "message": "Removing…"
+  },
+  "reorderHint": {
+    "message": "Tip: the first three profiles open with Alt+Shift+1, 2 and 3. Reorder with the ⋯ menu or Alt+↑/↓."
+  },
+  "restoredBaseName": {
+    "message": "Restored"
+  },
+  "save": {
+    "message": "Save"
+  },
+  "scanHint": {
+    "message": "Open it, then on the phone for that account go to WhatsApp → Settings → Linked devices → Link a device, and scan the QR code."
+  },
+  "settingDiagnostics": {
+    "message": "Technical details"
+  },
+  "settingDiagnosticsHelp": {
+    "message": "Show extra technical information in the profile label's panel. Useful when reporting a problem."
+  },
+  "settingGroupTabs": {
+    "message": "Group tabs by profile"
+  },
+  "settingGroupTabsHelp": {
+    "message": "Put each profile's tab in a Chrome tab group with the profile's name and colour."
+  },
+  "settingKeepAwake": {
+    "message": "Keep profiles connected"
+  },
+  "settingKeepAwakeHelp": {
+    "message": "Stop Chrome's Memory Saver from unloading profile tabs, so they stay connected and keep notifying you."
+  },
+  "settingNotificationPrefix": {
+    "message": "Profile name in notifications"
+  },
+  "settingNotificationPrefixHelp": {
+    "message": "Start WhatsApp's notification titles with the profile's name."
+  },
+  "settingPageBadge": {
+    "message": "Profile label in WhatsApp"
+  },
+  "settingPageBadgeHelp": {
+    "message": "Show a coloured bar and the profile's name at the top of the WhatsApp page."
+  },
+  "settingTabIcon": {
+    "message": "Profile icon on tabs"
+  },
+  "settingTabIconHelp": {
+    "message": "Show the profile's colour and emoji as the tab icon, with a red dot when something is unread. Handy for pinned tabs, which show no title."
+  },
+  "settingTitlePrefix": {
+    "message": "Profile name in tab titles"
+  },
+  "settingTitlePrefixHelp": {
+    "message": "Start the tab title with the profile's name, e.g. \"💼 Work · (3) WhatsApp\"."
+  },
+  "settings": {
+    "message": "Settings"
+  },
+  "settingsHeading": {
+    "message": "Options"
+  },
+  "settingsPageTitle": {
+    "message": "ProfileDeck settings"
+  },
+  "shortcutsChange": {
+    "message": "Change shortcuts"
+  },
+  "shortcutsHeading": {
+    "message": "Keyboard shortcuts"
+  },
+  "shortcutsText": {
+    "message": "Alt+Shift+W opens the profile list. Alt+Shift+1, 2 and 3 open the first three profiles. In Chrome's shortcut settings you can change these, and add shortcuts for profiles 4 and 5 and for switching to the next open profile."
+  },
+  "stateClosed": {
+    "message": "Not open"
+  },
+  "stateDeleting": {
+    "message": "Removing…"
+  },
+  "stateOpen": {
+    "message": "Open"
+  },
+  "stateOpenUnread": {
+    "message": "Open · $COUNT$ unread",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "stateProblem": {
+    "message": "Stopped – click to see why"
+  },
+  "statusElsewhere": {
+    "message": "This profile is open in another tab. WhatsApp runs one tab per account, so use that tab or choose “Use here” in this one."
+  },
+  "statusFatal": {
+    "message": "Stopped: WhatsApp's background process could not be separated from your other profiles. Reload the tab; if it happens again, copy the diagnostics and report it."
+  },
+  "statusHelperFailed": {
+    "message": "A WhatsApp helper process failed to start. Search or media may not work; reload the tab."
+  },
+  "statusInstallFailed": {
+    "message": "Stopped: separate storage could not be set up in this tab."
+  },
+  "statusMain": {
+    "message": "Main profile: WhatsApp's own storage. Other profiles are hidden from this tab and protected from it."
+  },
+  "statusOk": {
+    "message": "Separate storage is active for this profile."
+  },
+  "statusStarting": {
+    "message": "Starting WhatsApp with separate storage…"
+  },
+  "statusWaiting": {
+    "message": "Waiting for WhatsApp to start…"
+  },
+  "statusWorkerFailed": {
+    "message": "WhatsApp's background process failed to start in this profile. Reload the tab; if it happens again, copy the diagnostics and report it."
+  },
+  "statusWorkerUnisolated": {
+    "message": "Warning: WhatsApp started a background process without separate storage. Close this tab and report it."
+  },
+  "step1Text": {
+    "message": "Give it a name and colour, so you can tell your accounts apart."
+  },
+  "step1Title": {
+    "message": "Create a profile"
+  },
+  "step2Text": {
+    "message": "It opens WhatsApp Web in a new tab with its own, separate login. On that account's phone go to Settings → Linked devices → Link a device and scan the QR code."
+  },
+  "step2Title": {
+    "message": "Open it and link your phone"
+  },
+  "step3Text": {
+    "message": "Every profile stays logged in, in its own tab. Switch with the toolbar button or the keyboard:"
+  },
+  "step3Title": {
+    "message": "Switch any time"
+  },
+  "unmanagedBanner": {
+    "message": "$COUNT$ WhatsApp tab(s) were open before ProfileDeck started and are not protected yet. Reload them before using your profiles.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "unmanagedReload": {
+    "message": "Reload them now"
+  },
+  "versionLabel": {
+    "message": "Version $VERSION$",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "1.0.0"
+      }
+    }
+  },
+  "welcomePageTitle": {
+    "message": "Welcome to ProfileDeck"
+  },
+  "welcomeSubtitle": {
+    "message": "Use several WhatsApp Web accounts side by side, each in its own tab."
+  },
+  "welcomeTitle": {
+    "message": "Welcome to ProfileDeck"
+  },
+  "yourProfiles": {
+    "message": "Add a profile"
+  }
+}
