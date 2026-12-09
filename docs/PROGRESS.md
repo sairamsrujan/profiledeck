@@ -1,7 +1,17 @@
 # Progress log
 
-The roadmap is in [ASSESSMENT.md](ASSESSMENT.md) §9. Each entry records what was done, how
-it was verified, and what is still open. Numbers come from real runs on the dates given.
+The work is planned in five stages:
+
+1. **Essentials:** version control, CI on GitHub, security fixes at the message boundary,
+   a written threat model.
+2. **Industry-standard tooling:** Playwright Test, a fake browser API for unit tests,
+   coverage, Dependabot and CodeQL.
+3. **Testing and reliability:** failure paths, invariants, performance and flakiness runs.
+4. **Production readiness:** testing and security docs, a release workflow.
+5. **Final review:** a demo and a last check that every doc matches the code.
+
+Each entry records what was done, how it was verified, and what is still open. Numbers come
+from real runs on the dates given.
 
 ## Stage 1: Essentials (started 2026-12-09, branch `stage-1/essentials`)
 
@@ -10,12 +20,14 @@ it was verified, and what is still open. Numbers come from real runs on the date
 | Task | Result | Verified by |
 |---|---|---|
 | Version control | Git repository; baseline commit of 1.1.0 on `main`; Stage 1 work on `stage-1/essentials` in small commits | `git log` |
-| S1: per-sender message permissions | WhatsApp tabs may send only the 6 page messages; only extension pages may read or change profiles and settings (`src/background/requests.ts`) | 23 new unit tests (`tests/unit/requests.test.ts`); a compile-time check fails the build if a message type is missing from the lists (tested by deleting one: `tsc` failed as expected) |
-| S2: message shape checks and caps | Unknown tones or codes are rejected; page text is cut to fixed limits; counts are clamped | 2 new e2e checks. **Both failed on the old build** (it stored `{tone: "good", code: "pwned"}` and a 100,000-character detail) and pass now |
-| E2: first profile announcement wins | Already true in the code; now covered by a test | New e2e check |
-| S3: threat model | Written: what the isolation protects against, and what it doesn't (it's namespacing, not a sandbox) | [ARCHITECTURE.md](ARCHITECTURE.md) §8 |
-| S4: `maskToString` experiment | The live login page works with masking switched off. Logged-in behaviour is unknown, so the code is unchanged; decision deferred to real-account QA | Live check with masking off: Main + 2 profiles, both verdicts green. [ARCHITECTURE.md](ARCHITECTURE.md) §9 |
-| Docs accuracy | The assessment was corrected (W3 withdrawn, `CHANGELOG.md` exists, E1 reworded); the README now lists OPFS and links the architecture doc | Review |
+| Per-sender message permissions | WhatsApp tabs may send only the 6 page messages; only extension pages may read or change profiles and settings (`src/background/requests.ts`) | 23 new unit tests (`tests/unit/requests.test.ts`); a compile-time check fails the build if a message type is missing from the lists (tested by deleting one: `tsc` failed as expected) |
+| Message shape checks and caps | Unknown tones or codes are rejected; page text is cut to fixed limits; counts are clamped | 2 new e2e checks. **Both failed on the old build** (it stored `{tone: "good", code: "pwned"}` and a 100,000-character detail) and pass now |
+| First profile announcement wins | Already true in the code; now covered by a test | New e2e check |
+| Threat model | Written: what the isolation protects against, and what it doesn't (it's namespacing, not a sandbox) | [ARCHITECTURE.md](ARCHITECTURE.md) §8 |
+| `maskToString` experiment | The live login page works with masking switched off. Logged-in behaviour is unknown, so the code is unchanged; decision deferred to real-account QA | Live check with masking off: Main + 2 profiles, both verdicts green. [ARCHITECTURE.md](ARCHITECTURE.md) §9 |
+| Docs accuracy | The README now lists OPFS and links the architecture doc | Review |
+| Commit author | Commits use the GitHub noreply address, not a personal email | `git log --format=%ae` |
+| Licence | None for now, so all rights are reserved; the README says so | README |
 
 ### Found and fixed along the way
 
@@ -37,11 +49,9 @@ it was verified, and what is still open. Numbers come from real runs on the date
 
 | Task | Waiting for |
 |---|---|
-| Push to GitHub and get CI green | Your OK to publish the repository (public or private) |
-| `LICENSE` | Your choice of licence |
+| Get CI green on GitHub | The first CI run, on the Stage 1 pull request |
 | Real-account QA (`docs/QA-CHECKLIST.md`) | You, with two WhatsApp numbers. Ideally once more on a build with `maskToString` off (ARCHITECTURE.md §9) |
-| `spike/` folder | Your decision: keep with a note, archive, or delete |
-| Commit author email | The commits use your Gmail address. Before a **public** push you may prefer your GitHub "noreply" address; it's easy to change before the first push, not after |
+| `spike/` folder | Your decision: keep it (it has a reference-only note), archive it, or delete it |
 
 ### Known limitations (unchanged)
 See [ARCHITECTURE.md](ARCHITECTURE.md) §10.

@@ -68,3 +68,7 @@ tests/unit/      Vitest
 tests/e2e/       Playwright suites and the mock WhatsApp site
 spike/           Phase 0 prototype (reference only)
 ```
+
+## Licence
+There is no licence yet, so all rights are reserved: you can read the code here, but not
+copy, change or redistribute it.
