@@ -1,5 +1,7 @@
 # ProfileDeck
 
+[![CI](https://github.com/sairamsrujan/profiledeck/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/sairamsrujan/profiledeck/actions/workflows/ci.yml)
+
 A Chrome extension (Manifest V3) that runs several WhatsApp Web accounts at the same time in
 one Chrome profile, each in its own tab.
 
