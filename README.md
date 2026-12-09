@@ -11,7 +11,9 @@ profile its own copy of the site's storage by prefixing every storage name
 (`wawc` → `wamp:<profile>:wawc`): IndexedDB, localStorage, sessionStorage, Cache Storage,
 Web Locks, BroadcastChannel and the private file system (OPFS), also inside WhatsApp's workers. A plain WhatsApp tab is the
 **Main** profile, which keeps the real names and can't see or delete other profiles' data.
-Details: [docs/PLAN.md](docs/PLAN.md) §5 and [docs/PHASE0-SPIKE.md](docs/PHASE0-SPIKE.md).
+Details, including what the isolation does and doesn't protect against:
+[docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). Background: [docs/PLAN.md](docs/PLAN.md) §5 and
+[docs/PHASE0-SPIKE.md](docs/PHASE0-SPIKE.md).
 
 ## Develop
 ```bash
