@@ -21,6 +21,7 @@ from real runs on the dates given.
 |---|---|---|
 | Version control | Git repository; baseline commit of 1.1.0 on `main`; Stage 1 work on `stage-1/essentials` in small commits | `git log` |
 | Public repository | https://github.com/sairamsrujan/profiledeck; `main` holds the 1.1.0 baseline, and Stage 1 is [pull request #1](https://github.com/sairamsrujan/profiledeck/pull/1); CI badge in the README | GitHub |
+| CI green on GitHub | First runs on 2026-12-09, all passing on Ubuntu: typecheck, lint, unit tests, e2e checks and the extension zip. The 1.1.0 baseline on `main`: 56 unit, 71 e2e. Stage 1: 79 unit, 75 e2e. About 1 minute per run | [Baseline run](https://github.com/sairamsrujan/profiledeck/actions/runs/48262180587), [Stage 1 run](https://github.com/sairamsrujan/profiledeck/actions/runs/48262299538) |
 | Per-sender message permissions | WhatsApp tabs may send only the 6 page messages; only extension pages may read or change profiles and settings (`src/background/requests.ts`) | 23 new unit tests (`tests/unit/requests.test.ts`); a compile-time check fails the build if a message type is missing from the lists (tested by deleting one: `tsc` failed as expected) |
 | Message shape checks and caps | Unknown tones or codes are rejected; page text is cut to fixed limits; counts are clamped | 2 new e2e checks. **Both failed on the old build** (it stored `{tone: "good", code: "pwned"}` and a 100,000-character detail) and pass now |
 | First profile announcement wins | Already true in the code; now covered by a test | New e2e check |
@@ -50,7 +51,6 @@ from real runs on the dates given.
 
 | Task | Waiting for |
 |---|---|
-| Get CI green on GitHub | The first CI runs, started 2026-12-09 on `main` and on [pull request #1](https://github.com/sairamsrujan/profiledeck/pull/1) |
 | Real-account QA (`docs/QA-CHECKLIST.md`) | You, with two WhatsApp numbers. Ideally once more on a build with `maskToString` off (ARCHITECTURE.md §9) |
 | `spike/` folder | Your decision: keep it (it has a reference-only note), archive it, or delete it |
 
