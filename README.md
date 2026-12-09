@@ -9,7 +9,7 @@ Not affiliated with, endorsed or sponsored by WhatsApp or Meta.
 A script runs in each web.whatsapp.com tab before WhatsApp's own code and gives the tab's
 profile its own copy of the site's storage by prefixing every storage name
 (`wawc` → `wamp:<profile>:wawc`): IndexedDB, localStorage, sessionStorage, Cache Storage,
-Web Locks and BroadcastChannel, also inside WhatsApp's workers. A plain WhatsApp tab is the
+Web Locks, BroadcastChannel and the private file system (OPFS), also inside WhatsApp's workers. A plain WhatsApp tab is the
 **Main** profile, which keeps the real names and can't see or delete other profiles' data.
 Details: [docs/PLAN.md](docs/PLAN.md) §5 and [docs/PHASE0-SPIKE.md](docs/PHASE0-SPIKE.md).
 

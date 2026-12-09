@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+Safer
+- The background checks every message before acting on it. WhatsApp tabs can only report
+  their own state (unread count, health, storage scan, data-removal result); only the
+  extension's own pages can read or change profiles and settings. Malformed messages are
+  rejected, and text a web page sends is cut to a fixed length.
+
 ## 1.1.0 (2026-12-07)
 
 New
