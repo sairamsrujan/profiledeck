@@ -1,5 +1,7 @@
 # ProfileDeck
 
+[![CI](https://github.com/sairamsrujan/profiledeck/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/sairamsrujan/profiledeck/actions/workflows/ci.yml)
+
 A Chrome extension (Manifest V3) that runs several WhatsApp Web accounts at the same time in
 one Chrome profile, each in its own tab.
 
@@ -9,9 +11,11 @@ Not affiliated with, endorsed or sponsored by WhatsApp or Meta.
 A script runs in each web.whatsapp.com tab before WhatsApp's own code and gives the tab's
 profile its own copy of the site's storage by prefixing every storage name
 (`wawc` → `wamp:<profile>:wawc`): IndexedDB, localStorage, sessionStorage, Cache Storage,
-Web Locks and BroadcastChannel, also inside WhatsApp's workers. A plain WhatsApp tab is the
+Web Locks, BroadcastChannel and the private file system (OPFS), also inside WhatsApp's workers. A plain WhatsApp tab is the
 **Main** profile, which keeps the real names and can't see or delete other profiles' data.
-Details: [docs/PLAN.md](docs/PLAN.md) §5 and [docs/PHASE0-SPIKE.md](docs/PHASE0-SPIKE.md).
+Details, including what the isolation does and doesn't protect against:
+[docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). Background: [docs/PLAN.md](docs/PLAN.md) §5 and
+[docs/PHASE0-SPIKE.md](docs/PHASE0-SPIKE.md).
 
 ## Develop
 ```bash
@@ -66,3 +70,7 @@ tests/unit/      Vitest
 tests/e2e/       Playwright suites and the mock WhatsApp site
 spike/           Phase 0 prototype (reference only)
 ```
+
+## Licence
+There is no licence yet, so all rights are reserved: you can read the code here, but not
+copy, change or redistribute it.

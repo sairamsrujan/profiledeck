@@ -152,6 +152,19 @@ export async function runLifecycle() {
       const r = await m(work, 'notifyCheck');
       eq(r.title, '💼 Work · New message');
     });
+    await check('an empty page title shows just the profile label, without doubling it', async () => {
+      // document.title trims the trailing space of "💼 Work · ", which once made the
+      // prefix unrecognisable and doubled it (seen on the live login page, 2026-12-09).
+      try {
+        await m(work, 'setTitle', '');
+        await until(async () => (await work.title()) === '💼 Work', { what: 'label-only title' });
+        await sleep(300);
+        eq(await work.title(), '💼 Work', 'title after it settled');
+      } finally {
+        await m(work, 'setTitle', '(3) WhatsApp');
+        await until(async () => (await work.title()) === '💼 Work · (3) WhatsApp', { what: 'title restored' });
+      }
+    });
 
     section('Worker health');
     await check('the backend worker starts isolated and the verdict reaches the background', async () => {
@@ -299,6 +312,46 @@ export async function runLifecycle() {
       } finally {
         await bad.close();
       }
+    });
+
+    section('Messages from the page are checked');
+    // Scripts in the WhatsApp page can dispatch the same DOM events the isolation
+    // script uses to talk to the bridge. The background must not store whatever they say.
+    const workEntry = async () => Object.values(await tabsOf()).find((e) => e.profile === workId && !e.wipe);
+    const dispatch = (page, type, detail) =>
+      page.evaluate(([t, d]) => document.dispatchEvent(new CustomEvent(t, { detail: JSON.stringify(d) })), [type, detail]);
+    await check('a health report with an unknown tone or code is rejected', async () => {
+      const before = (await workEntry()).verdict;
+      ok(before, 'the Work tab has a verdict');
+      await dispatch(work, 'wamp:status', { tone: 'evil', code: 'ok' });
+      await dispatch(work, 'wamp:status', { tone: 'good', code: 'pwned' });
+      await sleep(400);
+      eq((await workEntry()).verdict, before, 'stored verdict');
+    });
+    await check('an oversized health report is cut to the limit', async () => {
+      const before = (await workEntry()).verdict;
+      try {
+        await dispatch(work, 'wamp:status', { ...before, detail: 'x'.repeat(100000) });
+        const v = await until(async () => {
+          const d = (await workEntry()).verdict?.detail;
+          return d ? d.length : 0;
+        }, { what: 'stored detail' });
+        eq(v, 300, 'stored detail length');
+      } finally {
+        // Put the page's own verdict back for the checks that follow.
+        await dispatch(work, 'wamp:status', before);
+        await until(async () => JSON.stringify((await workEntry()).verdict) === JSON.stringify(before), { what: 'verdict restored' });
+      }
+    });
+    await check('a second profile announcement from the page is ignored (the first one wins)', async () => {
+      const title = await work.title();
+      await dispatch(work, 'wamp:profile', { profile: 'pfake123', frame: 'top', mode: 'run' });
+      await dispatch(work, 'wamp:profile', { profile: workId, frame: 'top', mode: 'wipe' });
+      await sleep(600);
+      ok(await workEntry(), 'the Work tab is still registered to its profile');
+      eq(await work.title(), title, 'tab title');
+      eq(await work.evaluate(() => typeof window.mock), 'object', 'WhatsApp (mock) still running');
+      eq((await state()).profiles.some((p) => p.id === workId), true, 'Work profile still exists');
     });
 
     section('Open all, and profiles from an earlier install');

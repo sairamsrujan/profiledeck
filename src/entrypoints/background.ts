@@ -13,6 +13,7 @@ import {
   updateProfile,
   updateSettings,
 } from '../background/profiles';
+import { isAllowed, parseRequest, senderKind } from '../background/requests';
 import { loadState, updateState, watchState } from '../background/store';
 import {
   applyTabOptions,
@@ -123,7 +124,8 @@ async function handle(msg: Request, sender: { tab?: { id?: number } }): Promise<
       return view;
     }
     case 'tab-unread':
-      if (tabId !== undefined) await patchTab(tabId, { unread: Math.max(0, Math.min(99999, Math.floor(msg.unread) || 0)) });
+      // Already a whole number in range (see background/requests.ts).
+      if (tabId !== undefined) await patchTab(tabId, { unread: msg.unread });
       return { ok: true };
     case 'tab-status':
       if (tabId !== undefined) await patchTab(tabId, { verdict: msg.verdict });
@@ -189,12 +191,24 @@ async function handle(msg: Request, sender: { tab?: { id?: number } }): Promise<
 }
 
 export default defineBackground(() => {
-  browser.runtime.onMessage.addListener((msg: unknown, sender, sendResponse) => {
-    if (!msg || typeof msg !== 'object' || typeof (msg as Request).type !== 'string') return false;
+  const extensionBase = browser.runtime.getURL('/');
+  browser.runtime.onMessage.addListener((raw: unknown, sender, sendResponse) => {
+    if (!raw || typeof raw !== 'object' || typeof (raw as { type?: unknown }).type !== 'string') return false;
     // Only our own pages and content scripts can reach this listener (no
     // externally_connectable), but check the sender's extension id anyway.
     if (sender.id !== browser.runtime.id) return false;
-    handle(msg as Request, sender).then(sendResponse, (err: unknown) =>
+    // Then the shape of the message and whether this sender may send it.
+    const msg = parseRequest(raw);
+    if (!msg) {
+      sendResponse({ ok: false, error: 'invalid-message' });
+      return false;
+    }
+    const kind = senderKind(sender, extensionBase);
+    if (!kind || !isAllowed(msg.type, kind)) {
+      sendResponse({ ok: false, error: 'forbidden' });
+      return false;
+    }
+    handle(msg, sender).then(sendResponse, (err: unknown) =>
       sendResponse({ ok: false, error: String((err as Error)?.message ?? err) }),
     );
     return true; // async response

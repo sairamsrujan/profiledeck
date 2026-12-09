@@ -36,7 +36,9 @@ export interface ProfileInfo {
   notificationLabel: string | null;
 }
 
-export type Tone = 'good' | 'wait' | 'bad' | 'muted';
+/** Every health tone, as a list so messages can be checked at run time. */
+export const TONES = ['good', 'wait', 'bad', 'muted'] as const;
+export type Tone = (typeof TONES)[number];
 
 export interface Verdict {
   tone: Tone;
@@ -46,17 +48,20 @@ export interface Verdict {
   detail?: string;
 }
 
-export type VerdictCode =
-  | 'main'
-  | 'ok'
-  | 'starting'
-  | 'elsewhere'
-  | 'waiting'
-  | 'fatal'
-  | 'install-failed'
-  | 'worker-failed'
-  | 'worker-unisolated'
-  | 'helper-failed';
+/** Every verdict code, as a list so messages can be checked at run time. */
+export const VERDICT_CODES = [
+  'main',
+  'ok',
+  'starting',
+  'elsewhere',
+  'waiting',
+  'fatal',
+  'install-failed',
+  'worker-failed',
+  'worker-unisolated',
+  'helper-failed',
+] as const;
+export type VerdictCode = (typeof VERDICT_CODES)[number];
 
 export interface WipeResult {
   profile: string;

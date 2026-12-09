@@ -97,6 +97,18 @@ async function main() {
       if (st.every((s) => s.qr)) break;
       await sleep(2000);
     }
+    // WhatsApp starts its workers some time after the QR code appears: within 8 s until
+    // 2026-12-09, later since its login-page redesign. Wait until every profile's verdict
+    // has settled (good or bad) instead of for a fixed time.
+    const profilePages = Object.entries(tabs).filter(([label]) => label !== 'main').map(([, p]) => p);
+    const t0 = Date.now();
+    const settled = (v) => v && (v.tone === 'good' || v.tone === 'bad');
+    while (Date.now() - t0 < 120000) {
+      const verdicts = await Promise.all(profilePages.map((p) => diag(p).then((d) => d?.verdict).catch(() => null)));
+      if (verdicts.every(settled)) break;
+      await sleep(2000);
+    }
+    console.log(`Profile verdicts settled after ${Math.round((Date.now() - t0) / 1000)} s (limit 120 s)`);
     await sleep(8000); // let all three run together; watch for takeovers
 
     let allGood = true;

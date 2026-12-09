@@ -3,8 +3,7 @@
 Every step here is yours to do: it needs your Google account, your phones or a public URL.
 The code, tests, package, screenshots and listing text are ready.
 
-Everything below happens in this project folder:
-`/Users/rsairamsrujankumar/Projects/whatsapp extenstion`
+Everything below happens in the project folder (the one that contains `package.json`).
 
 ---
 
@@ -136,6 +135,5 @@ the email names the policy; send it to me and I'll fix the package or the wordin
   `npm run check` and `npm run zip`, then on the item's **Package** tab upload the new zip and
   submit again.
 - **Users with problems:** ask them for the **Copy diagnostics** report from the profile label.
-- **Version control:** this folder isn't a git repository yet. Ask me and I'll set up git,
-  make the first commit and push to your GitHub repository; the CI workflow in
-  `.github/workflows/ci.yml` then runs every check on each push.
+- **Version control:** the code is on GitHub at https://github.com/sairamsrujan/profiledeck.
+  The CI workflow in `.github/workflows/ci.yml` runs every check on each push and pull request.

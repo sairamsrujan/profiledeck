@@ -30,6 +30,11 @@ function send(msg: Request): Promise<unknown> {
   }
 }
 
+/** "💼 Work · " → "💼 Work". */
+function labelOnly(prefix: string): string {
+  return prefix.endsWith(' · ') ? prefix.slice(0, -3) : prefix.trimEnd();
+}
+
 function emit(type: string, detail: unknown) {
   document.dispatchEvent(new CustomEvent(type, { detail: typeof detail === 'string' ? detail : JSON.stringify(detail) }));
 }
@@ -189,8 +194,14 @@ export default defineContentScript({
       for (let changed = true; changed; ) {
         changed = false;
         for (const p of used) {
-          if (p && t.startsWith(p)) {
+          if (!p) continue;
+          if (t.startsWith(p)) {
             t = t.slice(p.length);
+            changed = true;
+          } else if (t === p.trimEnd() || t === labelOnly(p)) {
+            // Our title for an empty page title ("💼 Work"), or a prefix with nothing
+            // after it, which document.title reads back trimmed ("💼 Work ·").
+            t = '';
             changed = true;
           }
         }
@@ -203,7 +214,8 @@ export default defineContentScript({
       const wantPrefix =
         view && view.settings.titlePrefix && (view.profile.id !== MAIN_ID || profileCount > 1) ? `${labelOf(view.profile)} · ` : '';
       if (wantPrefix) used.add(wantPrefix);
-      const want = wantPrefix + original;
+      // With no page title, show just the label: "💼 Work", not a dangling "💼 Work ·".
+      const want = original ? wantPrefix + original : labelOnly(wantPrefix);
       if (current !== want) document.title = want;
       unread = unreadFromTitle(original);
       if (unread !== lastUnread && view) {
