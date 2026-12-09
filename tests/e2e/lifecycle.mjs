@@ -152,6 +152,19 @@ export async function runLifecycle() {
       const r = await m(work, 'notifyCheck');
       eq(r.title, '💼 Work · New message');
     });
+    await check('an empty page title shows just the profile label, without doubling it', async () => {
+      // document.title trims the trailing space of "💼 Work · ", which once made the
+      // prefix unrecognisable and doubled it (seen on the live login page, 2026-12-09).
+      try {
+        await m(work, 'setTitle', '');
+        await until(async () => (await work.title()) === '💼 Work', { what: 'label-only title' });
+        await sleep(300);
+        eq(await work.title(), '💼 Work', 'title after it settled');
+      } finally {
+        await m(work, 'setTitle', '(3) WhatsApp');
+        await until(async () => (await work.title()) === '💼 Work · (3) WhatsApp', { what: 'title restored' });
+      }
+    });
 
     section('Worker health');
     await check('the backend worker starts isolated and the verdict reaches the background', async () => {
